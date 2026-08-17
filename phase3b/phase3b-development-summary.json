@@ -1,0 +1,76 @@
+{
+  "phase": "PHASE_3B",
+  "treatment_id": "P3_T1_V4_PRO_MODEL_UPGRADE",
+  "status": "PHASE_3B_NO_GO",
+  "baseline": {
+    "correct": 61,
+    "total": 80,
+    "accuracy": 0.7625
+  },
+  "pro": {
+    "correct": 60,
+    "total": 80,
+    "accuracy": 0.75
+  },
+  "delta_correct_cases": -1,
+  "delta_percentage_points": -1.2499999999999956,
+  "paired_transitions": {
+    "baseline_pass_to_pro_pass": 58,
+    "baseline_pass_to_pro_fail": 3,
+    "baseline_fail_to_pro_pass": 2,
+    "baseline_fail_to_pro_fail": 17,
+    "recoveries": 2,
+    "regressions": 3,
+    "net_gain": -1,
+    "identity_verified": true
+  },
+  "operational": {
+    "baseline_truncation": 10,
+    "pro": {
+      "valid_inference_count": 80,
+      "valid_evaluation_count": 80,
+      "truncation_count": 14,
+      "finish_reason_distribution": {
+        "stop": 66,
+        "length": 14
+      },
+      "latency": {
+        "median_ms": 9500.012999999999,
+        "mean_ms": 16208.136499999999,
+        "p95_ms": 45926.819
+      },
+      "tokens": {
+        "prompt": 204593,
+        "cache_hit": 57344,
+        "cache_miss": 147249,
+        "completion": 116175,
+        "total": 320768
+      },
+      "historical_actual_cost_usd": 0.16533343699999997
+    },
+    "baseline_latency": {
+      "median_ms": 4175.012,
+      "mean_ms": 10613.026,
+      "p95_ms": 37684.835
+    },
+    "baseline_tokens": 291150,
+    "baseline_historical_actual_cost_usd": 0.0442035496,
+    "baseline_normalized_no_cache_cost_usd": 0.05287898
+  },
+  "cost": {
+    "pro_historical_actual_cost_usd": 0.16533343699999997,
+    "baseline_normalized_same_tariff_cost_usd": 0.164302545,
+    "pro_normalized_same_tariff_cost_usd": 0.190070205,
+    "normalized_cost_multiplier": 1.1568305591371089,
+    "common_tariff_source": "phase3b/phase3b-price-snapshot.json"
+  },
+  "isolation": {
+    "heldout_reads": 0,
+    "reserve_reads": 0,
+    "unused_case_content_reads": 0,
+    "new_baseline_runs": 0,
+    "new_treatment_runs": 1,
+    "new_evaluator_runs": 1
+  },
+  "authorized_next_step": "STOP PHASE 3. No second Treatment. A Development-only paired attribution is possible only under separate future authorization."
+}

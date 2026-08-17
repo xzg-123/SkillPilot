@@ -1,0 +1,39 @@
+{
+  "both_fail": {
+    "gold_rank_1": 10,
+    "gold_rank_not_1": 5,
+    "mean_baseline_completion_tokens": 2867.6,
+    "mean_baseline_latency_ms": 26567.944133333334,
+    "mean_treatment_completion_tokens": 949.8,
+    "mean_treatment_latency_ms": 8178.0024,
+    "n": 15
+  },
+  "both_pass": {
+    "gold_rank_1": 22,
+    "gold_rank_not_1": 24,
+    "mean_baseline_completion_tokens": 445.67391304347825,
+    "mean_baseline_latency_ms": 4849.4156304347825,
+    "mean_treatment_completion_tokens": 212.1304347826087,
+    "mean_treatment_latency_ms": 2093.4625217391304,
+    "n": 46
+  },
+  "fail_to_pass": {
+    "gold_rank_1": 3,
+    "gold_rank_not_1": 1,
+    "mean_baseline_completion_tokens": 1772,
+    "mean_baseline_latency_ms": 16560.128249999998,
+    "mean_treatment_completion_tokens": 271.75,
+    "mean_treatment_latency_ms": 2309.6205,
+    "n": 4
+  },
+  "interpretation": "Frozen Top-1 routing is held fixed; differences are diagnostic only and do not identify a routing treatment.",
+  "pass_to_fail": {
+    "gold_rank_1": 6,
+    "gold_rank_not_1": 9,
+    "mean_baseline_completion_tokens": 1063.6,
+    "mean_baseline_latency_ms": 10747.284533333333,
+    "mean_treatment_completion_tokens": 412.06666666666666,
+    "mean_treatment_latency_ms": 3507.6489333333334,
+    "n": 15
+  }
+}

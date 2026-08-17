@@ -1,0 +1,13 @@
+{
+  "authorization_exact_forward_in_memory_check": true,
+  "authorization_forwarded": true,
+  "authorization_present": true,
+  "credential_source_present": {
+    "DEEPSEEK_API_KEY": true,
+    "OPENAI_API_KEY": true
+  },
+  "credential_sources_equal": false,
+  "endpoint_configuration": "https://api.deepseek.com",
+  "r1_formal_credential_source": "OPENAI_API_KEY",
+  "r2_candidate_credential_source": "DEEPSEEK_API_KEY"
+}

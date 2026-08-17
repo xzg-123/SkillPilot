@@ -1,0 +1,35 @@
+{
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "created_at_utc": "2026-08-15T22:45:04.135848+00:00",
+  "canonical_artifacts": {
+    "development_working_subset": {
+      "path": "input/theoremqa-development-80.json",
+      "sha256": "dd9904b02fc83e9949bf816ab9dd77690f9e87aee7c49f36014b3394e37218fd"
+    },
+    "retrieval_artifact": {
+      "path": "artifacts/retrieval/theoremqa-development80-bm25-top50.json",
+      "sha256": "5056225f498f59513e5603556de0c11985d91d00c27310ae2d74388e7321282d"
+    },
+    "inference_artifact": {
+      "path": "artifacts/inference/theoremqa-development80-bm25-top1-direct.jsonl",
+      "sha256": "9d6bd9c3566fb48f2719113a6917987507fa315d2aac624628a788ee7cde196e"
+    },
+    "evaluation_artifact": {
+      "path": "artifacts/evaluation/theoremqa-development80-bm25-top1-direct.json",
+      "sha256": "22f3252c4eff5b173af69c54750e2f08619712d2efb6d35e78e98d734af2bd95"
+    },
+    "telemetry_artifact": {
+      "path": "artifacts/telemetry/deepseek-v4-flash-development80.jsonl",
+      "sha256": "f8b2090fd1da5aab1d10cb03311f2d7874c9d6e3eb385c559c9c92d4242d8739"
+    },
+    "joined_case_records": {
+      "path": "artifacts/analysis-input/development-baseline-case-records.jsonl",
+      "sha256": "03c1b1193b2aacc7eda0aada51bfc346d9ccc20795118cb394d079de73eb2747"
+    },
+    "baseline_summary": {
+      "path": "artifacts/baseline-summary.json",
+      "sha256": "a5a880fd79c932bfe554c4674c4b9014eea880b9042186b1c6ffe27f37bf10ff"
+    }
+  },
+  "source_replacement_allowed": false
+}

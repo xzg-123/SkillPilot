@@ -1,0 +1,83 @@
+{
+  "baseline_accuracy": "61/80 = 76.25%",
+  "baseline_failures": 19,
+  "mechanism_distribution": {
+    "RETRIEVAL_COVERAGE_FAILURE": 0,
+    "SKILL_SELECTION_FAILURE": 1,
+    "SKILL_APPLICATION_FAILURE": 0,
+    "CORE_REASONING_FAILURE": 0,
+    "FINAL_ANSWER_FAILURE": 0,
+    "INSTRUCTION_FOLLOWING_FAILURE": 0,
+    "TRUNCATION_DOMINANT_FAILURE": 1,
+    "EVALUATION_OR_BENCHMARK_EDGE": 7,
+    "INSUFFICIENT_EVIDENCE": 10
+  },
+  "high_confidence_distribution": {
+    "RETRIEVAL_COVERAGE_FAILURE": 0,
+    "SKILL_SELECTION_FAILURE": 1,
+    "SKILL_APPLICATION_FAILURE": 0,
+    "CORE_REASONING_FAILURE": 0,
+    "FINAL_ANSWER_FAILURE": 0,
+    "INSTRUCTION_FOLLOWING_FAILURE": 0,
+    "TRUNCATION_DOMINANT_FAILURE": 1,
+    "EVALUATION_OR_BENCHMARK_EDGE": 7,
+    "INSUFFICIENT_EVIDENCE": 0
+  },
+  "medium_confidence_distribution": {
+    "RETRIEVAL_COVERAGE_FAILURE": 0,
+    "SKILL_SELECTION_FAILURE": 0,
+    "SKILL_APPLICATION_FAILURE": 0,
+    "CORE_REASONING_FAILURE": 0,
+    "FINAL_ANSWER_FAILURE": 0,
+    "INSTRUCTION_FOLLOWING_FAILURE": 0,
+    "TRUNCATION_DOMINANT_FAILURE": 0,
+    "EVALUATION_OR_BENCHMARK_EDGE": 0,
+    "INSUFFICIENT_EVIDENCE": 0
+  },
+  "low_confidence_distribution": {
+    "RETRIEVAL_COVERAGE_FAILURE": 0,
+    "SKILL_SELECTION_FAILURE": 0,
+    "SKILL_APPLICATION_FAILURE": 0,
+    "CORE_REASONING_FAILURE": 0,
+    "FINAL_ANSWER_FAILURE": 0,
+    "INSTRUCTION_FOLLOWING_FAILURE": 0,
+    "TRUNCATION_DOMINANT_FAILURE": 0,
+    "EVALUATION_OR_BENCHMARK_EDGE": 0,
+    "INSUFFICIENT_EVIDENCE": 10
+  },
+  "actionable_failure_distribution": {
+    "RETRIEVAL_COVERAGE_FAILURE": 0,
+    "SKILL_SELECTION_FAILURE": 1,
+    "SKILL_APPLICATION_FAILURE": 0,
+    "CORE_REASONING_FAILURE": 0,
+    "FINAL_ANSWER_FAILURE": 0,
+    "INSTRUCTION_FOLLOWING_FAILURE": 0,
+    "TRUNCATION_DOMINANT_FAILURE": 1,
+    "EVALUATION_OR_BENCHMARK_EDGE": 0,
+    "INSUFFICIENT_EVIDENCE": 0
+  },
+  "routing_related_actionable_count": 1,
+  "skill_application_actionable_count": 0,
+  "reasoning_actionable_count": 0,
+  "final_answer_actionable_count": 0,
+  "instruction_following_actionable_count": 0,
+  "truncation_dominant_count": 1,
+  "insufficient_evidence_count": 10,
+  "primary_accuracy_opportunity": "NONE — no mechanism satisfies the single-main-treatment gates.",
+  "secondary_accuracy_opportunity": "Selective terminal-answer recovery near completion cap (one supported failure only).",
+  "primary_opportunity_actionable_coverage": 0,
+  "primary_opportunity_control_exposure": null,
+  "routing_reopen": "NO",
+  "thinking_policy": "PRESERVE_API_DEFAULT_ENABLED",
+  "recommended_intervention_family": null,
+  "main_treatment_authorized": false,
+  "gates": {
+    "causal_evidence": "FAIL",
+    "meaningful_coverage": "FAIL",
+    "single_causal_lever": "NOT_REACHED",
+    "runtime_implementability": "NOT_REACHED",
+    "regression_blast_radius": "NOT_REACHED",
+    "experimental_cleanliness": "NOT_REACHED"
+  },
+  "pass_control_exposure_artifact": "phase2a/phase2a-pass-control-exposure.jsonl"
+}

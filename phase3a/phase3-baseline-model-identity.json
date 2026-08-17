@@ -1,0 +1,92 @@
+{
+  "audit_status": "COMPLETE_WITH_DURABLE_LIMITATIONS",
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "requested_model": {
+    "value": "deepseek-v4-flash",
+    "evidence": [
+      "phase1b/baseline-config.json",
+      "phase1c/artifacts/inference/theoremqa-development80-bm25-top1-direct.jsonl (80/80 rows)",
+      "phase1c/artifacts/telemetry/deepseek-v4-flash-development80.jsonl (80/80 rows)"
+    ]
+  },
+  "returned_model": {
+    "value": null,
+    "status": "NOT_DURABLY_RECORDED"
+  },
+  "system_fingerprint": {
+    "value": null,
+    "status": "NOT_DURABLY_RECORDED"
+  },
+  "response_model_version": {
+    "value": null,
+    "status": "BASELINE_MODEL_VERSION_NOT_DURABLY_IDENTIFIED"
+  },
+  "provider_endpoint": {
+    "value": "https://api.deepseek.com",
+    "evidence": "phase1b/baseline-config.json"
+  },
+  "execution_window_utc": {
+    "first": "2026-08-15T22:28:29.419701+00:00",
+    "last": "2026-08-15T22:42:24.494697+00:00"
+  },
+  "request_parameters_durably_evidenced": {
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "thinking": {
+      "present": false,
+      "value": null,
+      "policy": "API_DEFAULT"
+    },
+    "reasoning_effort": {
+      "present": false,
+      "value": null,
+      "policy": "API_DEFAULT"
+    },
+    "stop": {
+      "present": false,
+      "value": null
+    },
+    "top_p": {
+      "present": false,
+      "value": null
+    },
+    "tools": {
+      "present": false,
+      "value": null
+    },
+    "response_format": {
+      "present": false,
+      "value": null
+    },
+    "extra_body": {
+      "present": false,
+      "value": null
+    },
+    "provider_endpoint": "https://api.deepseek.com",
+    "provider": "DeepSeek via OpenAI-compatible chat.completions",
+    "engine": "direct",
+    "worker_concurrency": 1,
+    "timeout_policy": "SDK/default client timeout; no per-request timeout argument durably recorded",
+    "retry_policy": {
+      "sdk_default_max_retries": 2,
+      "semantic_retries": "PROHIBITED",
+      "mechanical_retry": "Only after durable transport/provider incident proves no valid completion."
+    }
+  },
+  "observed_telemetry_fields": [
+    "completion_tokens",
+    "cost_telemetry_status",
+    "estimated_cost_usd",
+    "finish_reason",
+    "http_status",
+    "model",
+    "prompt_cache_hit_tokens",
+    "prompt_cache_miss_tokens",
+    "prompt_tokens",
+    "response_id",
+    "timestamp_utc",
+    "total_tokens",
+    "upstream_latency_ms"
+  ],
+  "limitation": "The frozen telemetry does not retain returned model identity, model revision, system fingerprint, raw request object, or provider response headers. This is recorded without rerunning Baseline."
+}

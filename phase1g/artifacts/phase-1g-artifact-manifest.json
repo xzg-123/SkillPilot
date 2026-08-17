@@ -1,0 +1,31 @@
+{
+  "artifacts": [
+    {
+      "byte_size": 2203,
+      "relative_path": "phase1g/runtime/skillpilot_t1_non_thinking.py",
+      "sha256": "50903ba8958831b51664ca0f909607103a9f92e489aa0408a6cd2a17207d73b5"
+    },
+    {
+      "byte_size": 20849,
+      "relative_path": "phase1g/run_phase_1g_gate.py",
+      "sha256": "b626275d82c6248fa60a28d016b5ce2242faef8620b42df626b8b71efc49fe7a"
+    },
+    {
+      "byte_size": 84208,
+      "relative_path": "phase1g/artifacts/phase-1g-request-shape-equivalence.jsonl",
+      "sha256": "a4cf3268a18aaa1e14f25cb21f7de1829853fabc32456c677a1559043c8ebc3e"
+    },
+    {
+      "byte_size": 1612,
+      "relative_path": "phase1g/artifacts/phase-1g-integrity-report.json",
+      "sha256": "ed7bfb9710c04b598377484d85f56a725386e338a0c8b31089b46b69b78b9f98"
+    },
+    {
+      "byte_size": 1139,
+      "relative_path": "phase1g/PHASE_1G_TREATMENT_IMPLEMENTATION_GATE.md",
+      "sha256": "0726fb8f38e6c8466b372da1c03b7e7adcdc27415da05cd967c66791f44469ca"
+    }
+  ],
+  "phase": "SKILLPILOT_PHASE_1G_TREATMENT_IMPLEMENTATION_GATE",
+  "self_hash_excluded": "The manifest cannot include its own final hash without a circular dependency."
+}

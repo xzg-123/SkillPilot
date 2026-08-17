@@ -1,0 +1,9 @@
+{
+  "authorization_preserved_exactly_in_memory": true,
+  "authorization_scheme": "Bearer",
+  "client_authorization_present": true,
+  "mock_upstream_receives_authorization": true,
+  "payload_preserved_exactly_in_memory": true,
+  "proxy_receives_authorization": true,
+  "real_deepseek_requests": 0
+}

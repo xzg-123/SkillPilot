@@ -1,0 +1,78 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Python environments, build products, caches, and editor state
+.venv*/
+**/.venv/
+**/.offline-sdk/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# Logs and large/run-specific telemetry
+*.log
+*.log.*
+*.jsonl
+*.sqlite
+*.db
+*.pid
+
+# Upstream source, benchmark data, downloaded model weights, and generated caches.
+# Obtain these from the original publishers; see ATTRIBUTIONS.md and REPRODUCIBILITY.md.
+SR-Agents/
+phase4/skillsight/upstream/
+**/data/
+**/input/
+**/smoke/
+**/corpus/
+**/models/
+**/cache/
+**/artifacts/inference/
+**/artifacts/telemetry/
+**/artifacts/retrieval/
+**/artifacts/evaluation/
+**/retrieval/
+**/evaluation/
+
+# Machine-specific execution evidence and raw per-case traces
+**/*stdout*.log
+**/*stderr*.log
+**/*telemetry*.jsonl
+**/*inference*.jsonl
+**/*transition*.jsonl
+**/*attempt*.json
+**/*evaluation*.json
+phase0r/WINDOWS_RUNTIME_RECIPE.md
+phase4/phase4c/pre-run-implementation-manifest.json
+phase4/phase4c-pre-r1/r1/launch-metadata.json
+phase4/recovery/PHASE_4B_R_RUNTIME_RECOVERY_REPORT.md
+phase4/recovery/phase4b-r-runtime-environment.json
+phase4/recovery-r2/phase4b-r2-runtime-environment.json
+
+# Local-only frozen source artifacts retained outside the public portfolio
+phase0/
+phase0r/
+phase0r1/
+phase1h-r2/formal-run/official-evaluation-summary.json
+phase4/phase4c-pre-r1/
+phase4/phase4c-r0/
+phase4/phase4c-r0a/
+phase4/phase4e/
+phase4/phase4e-r1/design40-access-manifest.json
+phase4/phase4e-r1/design40-generation-inputs.json
+phase4/recovery/
+phase4/recovery-r2/
+phase4/recovery-r2-observability/
+phase4/split/

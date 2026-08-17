@@ -1,0 +1,22 @@
+{
+  "phase": "SKILLPILOT_PHASE_1H_R2_AUTHENTICATION_RECOVERY_GATE",
+  "status": "SKILLPILOT_PHASE_1H_R2_AUTH_GATE_PASS",
+  "official_repo_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+  "official_worktree_clean": true,
+  "heldout_reads": 0,
+  "reserve_reads": 0,
+  "official_source_modifications": 0,
+  "benchmark_modifications": 0,
+  "evaluator_modifications": 0,
+  "treatment_semantic_modifications": 0,
+  "proxy_source_sha256": "c3db310ee072c845202099e5a8944024637b7d3bbc5f27133496c0f405b56081",
+  "offline_header_gate": "PASS",
+  "real_auth_canary": {
+    "executed": true,
+    "deepseek_calls": 1,
+    "http_success": true,
+    "valid_completion_present": true,
+    "authentication_error": false
+  },
+  "formal_treatment_run_executed": false
+}

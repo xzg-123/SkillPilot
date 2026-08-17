@@ -1,0 +1,36 @@
+{
+  "phase": "SKILLPILOT_PHASE_1H_R1_RUNTIME_PATH_RECOVERY",
+  "treatment_id": "T1_NON_THINKING_EXECUTION",
+  "gate_status": "SKILLPILOT_PHASE_1H_R1_BLOCKED_RUNTIME_INCOMPLETE",
+  "offline_runtime_gate": "SKILLPILOT_PHASE_1H_R1_RUNTIME_GATE_PASS",
+  "frozen_request_configuration": {
+    "plugin_engine": "skillpilot_t1_non_thinking_direct",
+    "model": "deepseek-v4-flash",
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "workers": 1,
+    "provider": "topk",
+    "provider_k": 1,
+    "thinking": "EXPLICITLY_DISABLED"
+  },
+  "runtime_result": {
+    "inference_records_written": 80,
+    "unique_instance_ids": 80,
+    "valid_treatment_inference": 0,
+    "error_records": 80,
+    "upstream_deepseek_requests": 80,
+    "http_401_count": 80,
+    "http_200_count": 0,
+    "proxy_transport_errors": 0,
+    "sdk_retries_observed": 0,
+    "manual_recovery": 0
+  },
+  "blocking_issue": "The route alias passed the offline 80/80 path-equivalence gate, but all 80 real upstream DeepSeek requests returned HTTP 401 authentication failure. No valid treatment completion was produced.",
+  "evaluation": "NOT_RUN: official evaluation requires 80/80 valid treatment inference.",
+  "rerun": "NOT_RUN: Phase 1H-R1 permits no second runtime remediation or retry after incomplete recovery inference.",
+  "heldout_reads": 0,
+  "reserve_reads": 0,
+  "official_source_modifications": 0,
+  "benchmark_modifications": 0,
+  "evaluator_modifications": 0
+}

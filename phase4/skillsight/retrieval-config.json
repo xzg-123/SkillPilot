@@ -1,0 +1,16 @@
+{
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "candidate_k": 300,
+  "lexical_beta": 1.0,
+  "top_k": 3,
+  "full_corpus_size": 26262,
+  "model_execution": "not-run-pending-frozen-lock-resolution",
+  "cache_policy": "no-full-corpus-embedding-in-phase4b",
+  "smoke_policy": {
+    "artificial_skills_min": 3,
+    "artificial_skills_max": 10,
+    "artificial_queries_min": 1,
+    "artificial_queries_max": 3,
+    "corpus_throughput_max": 100
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "phase": "SKILLPILOT_PHASE_1B_BASELINE_CONTRACT_FREEZE",
+  "status": "SKILLPILOT_PHASE_1B_PASS",
+  "official_sragents_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+  "official_worktree_clean": true,
+  "split_metadata_only": {
+    "development_ids": 80,
+    "heldout_validation_ids": 80,
+    "reserve_ids": 40,
+    "development_heldout_reserve_overlap": 0
+  },
+  "content_reads": {
+    "development": 0,
+    "heldout_validation": 0,
+    "reserve": 0
+  },
+  "new_deepseek_api_calls": 0,
+  "new_retrieval_inference_evaluation_artifacts": 0,
+  "official_source_modifications": 0,
+  "benchmark_modifications": 0
+}

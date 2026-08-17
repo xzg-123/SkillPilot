@@ -1,0 +1,402 @@
+[
+  {
+    "instance_id": "theoremqa_00481",
+    "hash_digest": "1b871eb38289457e4e7e545b7f84ee60a582a00a703208e2e87f13c9a0432806",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00558",
+    "hash_digest": "1be617e03705896c7302257e860fcd118f64b29330b0355643a4c4e6bd2aeb6e",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00310",
+    "hash_digest": "1c41b05a00c95a4b541fa24822dbeff066c9c362bc01ea44973e4192509b8c78",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00222",
+    "hash_digest": "1d048e3e7b1356a2bf1f06e2957d421d2118addc47fb0d61929e0584a087660b",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00620",
+    "hash_digest": "1d245fbebf4d1537b7da6774303bcfc40ef3b0c5985397ddde007d196f582f0f",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00283",
+    "hash_digest": "1d4e7411570b83cb1a0e99ae75f8246ed04205f28106cfa4506bd0b41a048d66",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00616",
+    "hash_digest": "1e00af13c0a32152adcc64ca29805a916489aa73495cc8bc64c27cd1cc192f10",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00101",
+    "hash_digest": "1e0bdd1bab4433b91b0f044cd1d6d653a71f137b0277dd80de4a4a65f120b408",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00337",
+    "hash_digest": "1e38733edf2abe1df32be5bd19c1293af293244e1c0b3567f763ef44f5711ac0",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00088",
+    "hash_digest": "1e64bd561a8d76f4734e5efcdb5fa4921f537dc7712f8ca5b18b717b9a169fdf",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00328",
+    "hash_digest": "1ed59101b2d2eacbb249c8b925902b5bf4d457bdf8c339e2e69a35e5d7a359df",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00512",
+    "hash_digest": "1fdd2aa3ce17408c5b92433d38798c221cdde51cdfd0a6f024ae232f6773d888",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00610",
+    "hash_digest": "1ff261b45664da9b4942b6ae58c860d8f90bc9462b0f6e7b60626c04921732b0",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00150",
+    "hash_digest": "20a27c6feca95a917a9b8c4fa9e2975f0dd73e4bde6a64567c15098dac03dffa",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00542",
+    "hash_digest": "20ec940d65afbff8a56226271163e1823890aff2b991b12704ff540302bd8c72",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00236",
+    "hash_digest": "213bd6c2d6969f3ca9e201b7e53ccc31c2e8fdfbc6fd00d4c33eeb6575e2fc9f",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00716",
+    "hash_digest": "215dfe67c0b79c7066dff626ad0253924b92416b9d776fde96bab4cb6e2fab6b",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00535",
+    "hash_digest": "21bd14648bb1beef7628e09ebff614c96b19436639c6f416fb62b54d148a240b",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00060",
+    "hash_digest": "2204a5bc2ec08af7a383d3a3c82f296f36c6386c87c0afca8e476473737d2cd7",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00440",
+    "hash_digest": "2205516a3abc517c1ff0c7c9f75ceee3d77c94121e1f3103b7cd8ded61fef5ac",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00166",
+    "hash_digest": "228ea7a2c451b1529f2f4fc1e1a8ff352baf7754c3b360aefdd7ff3c2bbfc1c3",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00048",
+    "hash_digest": "22de9ab1ffb5eb30897a5a82647ab670cba5c6e0026556d1b987b0964a0cc963",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00228",
+    "hash_digest": "2386a59353119e0d3d7fb9848e193b66a19ad6f66602007a8f5eb74cb2ffad93",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00547",
+    "hash_digest": "239b355acd2985372d1d27bb863975d3863019c51a39b6b6a53dc5bcfdf1f5b5",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00049",
+    "hash_digest": "23a1a706acdd0877716976b62fb93a22ef14aa4efd6ca563a4b4b03bdcc8247b",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00073",
+    "hash_digest": "2456360cde72cf2562abf0a53f787ba15def5498f30726cd67ff6f6275204719",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00600",
+    "hash_digest": "24a7d58a3ca7b86dd374afc73ed4dc8494fa3a53bc7512d0662f3434b414848f",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00144",
+    "hash_digest": "24af12fc0ddc05757d429a3699e1cfc1fe9b6b2c7b1b4f75e6ed307f44143b0e",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00336",
+    "hash_digest": "24f5c2eff65cdf70cb7955d7997dd74b367f23ad41f51e26f6abe7b4bfa095b9",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00596",
+    "hash_digest": "250ca16bb1471e7f7c3025cd25fe0df3fcbb935a5eb33c431dc90f5d3c77de35",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00678",
+    "hash_digest": "256fdf85f4d63056d85617e7f9f90e3112b4cb3edfa5eee90cba37f34c9be196",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00375",
+    "hash_digest": "25973c002acf09a0bc38a955f9578053b188c8a1056344581d8506385aac47da",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00009",
+    "hash_digest": "25a806306a4e893cc82610d7b9fb62609aeba753ceb0f9d3c4bbd3854fb3f7fc",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00309",
+    "hash_digest": "2605b7cd5bf1d20fe2e9247d16fd059b01458fe8953348dc87a990d82fb74b83",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00707",
+    "hash_digest": "276b88fcd4bf20179604e887bc48970df541e6989bad1d829fadc68c8888a75f",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00506",
+    "hash_digest": "27b3139a80a38c0117ca8d7c42c05c4d8510df8c8b0863493970d19c5c269711",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00629",
+    "hash_digest": "27cac49cf70ecf0ae954d86fae032b820e8be56b2a2c5f2459a0f8d719c90c50",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00189",
+    "hash_digest": "27cb773128405d9a7afa58d9d73d5844b29ddcea16933bc3f9e6eb787156804b",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00438",
+    "hash_digest": "27d4daaea487ce6a28e5d747e1e2dab18dcb857b82afb5eb321a3d9736279950",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00448",
+    "hash_digest": "28826cba097b15e25e20020f5d4cf4e7568f52d0f85c370cd1f9198c34fd58c9",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00286",
+    "hash_digest": "2908340996d7d4adad18b5a54e48aeaf87bd9d763c019b3b5b3da27a1e330b04",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00240",
+    "hash_digest": "295e8792d09394829b74b7de73d70c79f177b7e184caf954fb324e7827544397",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00516",
+    "hash_digest": "29a898b1609bfa1d4b62164624716771f79f859b214840e29bd4a5853b752a73",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00487",
+    "hash_digest": "2a1abd42a7830c26d25e1fc75d85ab79599db5175b42a76681b0a49cc0b9a2f9",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00371",
+    "hash_digest": "2a46bb20ac092474002185e664cb3dabcb828133f2e5b2040426f84e292db2f1",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00626",
+    "hash_digest": "2b6dd7e4ea83eea3823dd062650bef33ed3ccd6cf0197b434b9a4c6fcc0e17cb",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00057",
+    "hash_digest": "2c2c5ee97299185b2b3b1b6a3d95461f7eb1a6eebe44cc6510f131d116ab1fd0",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00471",
+    "hash_digest": "2c78ca1a8c4d5aba88ab7fd3138c86d90a330f777e21359b5615efc8eefa2b45",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00469",
+    "hash_digest": "2cbdcacf3421362fee08bc88bc76d0daef3fd5a269badef1f1ab14eb297b1a02",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00095",
+    "hash_digest": "2ce04b2c9cb57f401daf60ad3590cf282afe3bf0120c8cf880d23179eda74d0f",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00475",
+    "hash_digest": "2cf814c29e5a6920b24181bde94fdfa142940844947726c053adc05b1425b64c",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00442",
+    "hash_digest": "2e144c81503befb5e8f8b98c3a7f780dbbf062f4c2e3b32dd1c4c734c3895d48",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00128",
+    "hash_digest": "2ef3aecbd14b7b33e231795b20ecb7b9aa6e52c94d70fc03d40172590b13e021",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00366",
+    "hash_digest": "2efce0e9c6fb1c062774d5586a834ac70a2f26831a3371eecc57a9fd48445c71",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00709",
+    "hash_digest": "2f072f231f323b827a2a46ec2d318e4a7961af43a2948401f89c23c9cc50f688",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00410",
+    "hash_digest": "2f198d8db18084cb2092a66ca59f0d341c6687a4123cd13b04cf918194601c87",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00042",
+    "hash_digest": "2f9620a3818d70b8fbfb8df70c7b59c9b5f4d3facd2f70d9f995a74cb9cf9bc3",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00028",
+    "hash_digest": "30005d13014166f7ee47f22795ffd182dfb11889bf50a55e4a20b3abad33fee0",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00206",
+    "hash_digest": "30064f8762541b0abb23d0d0d20ca9aafbdc296db044719f8bd8a9cbac59d683",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00715",
+    "hash_digest": "304d707ad44e0d4e9f3830ce09cb822f653f1848497445e198dd41885023b12a",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00130",
+    "hash_digest": "30c70d34e09937f74fea5a183d74b6e6ca038d349ac9595547c029d0ebc67448",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00037",
+    "hash_digest": "30dca7d0c6a3f788f2622bd62d7745eb3bf3ca853e3f47a2026b20b8c252f0fb",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00248",
+    "hash_digest": "316fcc93df01c3e44f7cfd58fd23f1a9d583c3ed5abff80dd2e7f74aac391931",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00691",
+    "hash_digest": "3175926375a16351d6ef8ac8a6bd0ba56f18d6c1d6f6233a71656fb3b587ed13",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00486",
+    "hash_digest": "31763873cca0910fa3822a339e769c36d01ea9849ec59e20803f610a44b2eba3",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00681",
+    "hash_digest": "31b3943417dd7d30cd7dd22e6f9714190b4add77644da8210452d6a0054c8dcd",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00688",
+    "hash_digest": "31cc73089c1bc8755b67130984f6581e3e8705146c11137f08e625139a4a8c5c",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00525",
+    "hash_digest": "32262d3b7c9515922c1e49b70897afbe1fa5c909255b48b547041effcb8c1f9d",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00364",
+    "hash_digest": "323ffc296fe3fc7eaee2903edddf38ada7036fbb47b0857d734ff78e4b050a5e",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00102",
+    "hash_digest": "32f38ec6d81550a5f157bbc146db40af76f01e7c82d98534f4e5ef3eb631a44b",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00551",
+    "hash_digest": "33a9adfe7064a532638cc986cbdbca6361f88a3ba752f4c0275e1e0efc42590f",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00200",
+    "hash_digest": "33b544af35e63d241639ad4ca6661221c5746ee03510895c5182c45d09e2d0d1",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00418",
+    "hash_digest": "345bfb0d242139f55b0dfefbb46f98242975eb5375338dda8fa92be18f9926dd",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00675",
+    "hash_digest": "34d067174424bf30d4df27b16abbbd14d695785eb86aa1fc2527da36daa98357",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00628",
+    "hash_digest": "351fe5568b4ce9b9556585bd3b077ff8dedf5ff39a3dcb770ae0c0b127b6ff50",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00598",
+    "hash_digest": "3573f591ad1820e14f40e6a7b07c6286579e2d348d5428b1740ef965ebf570f3",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00211",
+    "hash_digest": "357fc904f249296c6ca6c59966f4a3cff6e0410938c1e7c9927be7c72ccfc8eb",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00705",
+    "hash_digest": "3621e12360a7f1311d1b3e04a27776a6c353988dec56304a5304bb594d77f997",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00246",
+    "hash_digest": "365ff139b91c73e735a552eb82d7aef1daff0f8f4b27221ce842dab9bdf25363",
+    "split": "HELD_OUT_VALIDATION"
+  },
+  {
+    "instance_id": "theoremqa_00682",
+    "hash_digest": "3669940f5fdf75afbd8c5722dfd0326302d79d6e4579c00b9f8ad2a81e4d410e",
+    "split": "HELD_OUT_VALIDATION"
+  }
+]

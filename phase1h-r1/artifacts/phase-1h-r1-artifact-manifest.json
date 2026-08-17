@@ -1,0 +1,17 @@
+{
+  "phase": "SKILLPILOT_PHASE_1H_R1_RUNTIME_PATH_RECOVERY",
+  "gate_status": "SKILLPILOT_PHASE_1H_R1_BLOCKED_RUNTIME_INCOMPLETE",
+  "self_hash_excluded": "The manifest cannot contain its own final hash without a circular dependency.",
+  "artifacts": [
+    {"relative_path":"phase0r/telemetry/deepseek_telemetry_proxy.py","byte_size":10845,"sha256":"c3db310ee072c845202099e5a8944024637b7d3bbc5f27133496c0f405b56081"},
+    {"relative_path":"phase1h-r1/run_offline_runtime_path_gate.py","byte_size":7798,"sha256":"ad73aa7447cdc72ce438e05c6a7399e685c70bd0ccf818dc0955d082b2fd4d21"},
+    {"relative_path":"phase1h-r1/artifacts/phase-1h-r1-runtime-path-equivalence.jsonl","byte_size":24720,"sha256":"befd88567fad4694a90ac9018dde6829012fee0157eb51e5ff24b46f3c5ff8d0"},
+    {"relative_path":"phase1h-r1/artifacts/phase-1h-r1-runtime-recovery-integrity.json","byte_size":504,"sha256":"23efa2e3c83bb66bebc4193b57662af93137f0298d4139e871e8e56130af5898"},
+    {"relative_path":"phase1h-r1/artifacts/phase-1h-r1-offline-proxy-telemetry.jsonl","byte_size":29059,"sha256":"b4085ac9cb8e0ff14f81cc29022ac8f2641085e6e7acb5c0579f8e09d696bf51"},
+    {"relative_path":"phase1h-r1/artifacts/phase-1h-r1-recovery-freeze.json","byte_size":993,"sha256":"b57fe20373201c4f173c4c685685304cb6d6ce41b132fa0b26c4bf74df89d101"},
+    {"relative_path":"phase1h-r1/artifacts/phase-1h-r1-treatment-inference.jsonl","byte_size":27120,"sha256":"352c2b1b4adc54c3dff650a9280d7d173ca200e8b023ba87fc69445d1688c11b"},
+    {"relative_path":"phase1h-r1/artifacts/phase-1h-r1-treatment-telemetry.jsonl","byte_size":29831,"sha256":"7749ec2630da7fed9a925e0dade84086a924b07c2cfa5233e58fe4f58b599ec8"},
+    {"relative_path":"phase1h-r1/artifacts/phase-1h-r1-runtime-blocked-report.json","byte_size":1436,"sha256":"789c7810370ba76290ff1535befee0bbeb77ce874e67ce5432ffcee95f73e1c5"},
+    {"relative_path":"phase1h-r1/PHASE_1H_R1_RUNTIME_PATH_RECOVERY.md","byte_size":893,"sha256":"9cd41d7e4531854176b20236b43140caca64ff092ac0463dee16574ed026c8f5"}
+  ]
+}

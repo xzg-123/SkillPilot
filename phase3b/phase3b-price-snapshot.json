@@ -1,0 +1,31 @@
+{
+  "phase": "PHASE_3B_SINGLE_V4_PRO_DEVELOPMENT_RUN",
+  "model": "deepseek-v4-pro",
+  "currency": "USD",
+  "cache_hit_input_per_1m": 0.003625,
+  "cache_miss_input_per_1m": 0.435,
+  "output_per_1m": 0.87,
+  "captured_at_utc": "2026-08-16T11:45:22.4469728Z",
+  "timezone_at_capture": "Europe/London (BST, UTC+01:00)",
+  "execution_time_relation_to_2026-08-16T16:00:00Z_pricing_transition": "BEFORE",
+  "source": {
+    "publisher": "DeepSeek API Docs",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing/?article_id=article_1779470751466_8",
+    "access_method": "official documentation lookup during Phase 3B preflight",
+    "price_unit": "USD per 1M tokens"
+  },
+  "deepseek_v4_pro": {
+    "model": "deepseek-v4-pro",
+    "cache_hit_input_per_1m_usd": 0.003625,
+    "cache_miss_input_per_1m_usd": 0.435,
+    "output_per_1m_usd": 0.87
+  },
+  "deepseek_v4_flash_reference": {
+    "model": "deepseek-v4-flash",
+    "cache_hit_input_per_1m_usd": 0.0028,
+    "cache_miss_input_per_1m_usd": 0.14,
+    "output_per_1m_usd": 0.28
+  },
+  "peak_off_peak_status": "No peak/off-peak status or separate rate was stated in the consulted current V4 pricing table.",
+  "historical_cost_rule": "This snapshot is used for Phase 3B Pro historical actual-cost estimation only. Baseline historical actual cost remains bound to its 2026-08-15 snapshot. Normalized same-tariff comparison, if token/cache fields are complete, uses this one Phase 3B schedule for both models."
+}

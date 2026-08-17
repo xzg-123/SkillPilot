@@ -1,0 +1,19 @@
+{
+  "phase": "SKILLPILOT_PHASE_1F_MAIN_TREATMENT_DESIGN",
+  "status": "PASS",
+  "treatments_frozen": ["T1_NON_THINKING_EXECUTION"],
+  "single_intended_variable": "thinking enabled/API default enabled -> thinking explicitly disabled",
+  "phase1c_canonical_hashes_unchanged": true,
+  "phase1d_frozen_input_hashes_unchanged": true,
+  "phase1e_frozen_input_hashes_unchanged": true,
+  "deepseek_calls": 0,
+  "development_treatment_runs": 0,
+  "heldout_content_reads": 0,
+  "reserve_content_reads": 0,
+  "official_source_modifications": 0,
+  "benchmark_modifications": 0,
+  "official_source_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+  "official_worktree_clean": true,
+  "implementation_completed": false,
+  "no_network_request_shape_gate_required_before_execution": true
+}

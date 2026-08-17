@@ -1,0 +1,52 @@
+{
+  "B2": {
+    "cases": 40,
+    "agreement_3_of_3": {
+      "count": 26,
+      "rate": 0.65
+    },
+    "agreement_2_of_3": {
+      "count": 7,
+      "rate": 0.175
+    },
+    "full_disagreement": {
+      "count": 7,
+      "rate": 0.175
+    },
+    "verifier_trigger": {
+      "count": 7,
+      "rate": 0.175
+    },
+    "verifier_errors": 2,
+    "verifier_selected_candidate": {
+      "Candidate1": 3,
+      "Candidate2": 2,
+      "Candidate3": 2
+    }
+  },
+  "B3": {
+    "cases": 40,
+    "agreement_3_of_3": {
+      "count": 27,
+      "rate": 0.675
+    },
+    "agreement_2_of_3": {
+      "count": 8,
+      "rate": 0.2
+    },
+    "full_disagreement": {
+      "count": 5,
+      "rate": 0.125
+    },
+    "verifier_trigger": {
+      "count": 5,
+      "rate": 0.125
+    },
+    "verifier_errors": 2,
+    "verifier_selected_candidate": {
+      "Candidate1": 2,
+      "Candidate2": 1,
+      "Candidate3": 2
+    }
+  }
+}

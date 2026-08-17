@@ -1,0 +1,39 @@
+{
+  "phase": "SKILLPILOT_PHASE_1H_FORMAL_DEVELOPMENT_TREATMENT",
+  "treatment_id": "T1_NON_THINKING_EXECUTION",
+  "gate_status": "SKILLPILOT_PHASE_1H_BLOCKED_RUNTIME_INCOMPLETE",
+  "preflight": {
+    "official_repo_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+    "official_worktree_clean": true,
+    "phase_1g_hashes_match": true,
+    "development_expected": 80,
+    "development_unique": 80,
+    "heldout_reads": 0,
+    "reserve_reads": 0
+  },
+  "frozen_request_configuration": {
+    "plugin_engine": "skillpilot_t1_non_thinking_direct",
+    "model": "deepseek-v4-flash",
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "workers": 1,
+    "provider": "topk",
+    "provider_k": 1,
+    "thinking": "EXPLICITLY_DISABLED"
+  },
+  "runtime_result": {
+    "inference_records_written": 80,
+    "unique_instance_ids": 80,
+    "valid_treatment_inference": 0,
+    "error_records": 80,
+    "distinct_error_count": 1,
+    "local_proxy_http_404_count": 80,
+    "upstream_deepseek_requests_forwarded": 0,
+    "real_deepseek_api_calls": 0,
+    "sdk_retries_observed": 0,
+    "manual_recovery": 0
+  },
+  "blocking_issue": "The OpenAI client constructed the local proxy route as /v1/chat/completions while the frozen telemetry proxy accepts only /chat/completions. Each local proxy request returned HTTP 404 before upstream forwarding, leaving 0/80 valid treatment inferences.",
+  "evaluation": "NOT_RUN: formal evaluation is forbidden unless valid treatment inference is 80/80.",
+  "rerun": "NOT_RUN: the frozen runtime-incident rule prohibits an unapproved rerun or parameter adjustment after incomplete formal inference."
+}

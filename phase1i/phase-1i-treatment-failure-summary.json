@@ -1,0 +1,21 @@
+{
+  "api_calls": 0,
+  "decision": "STOP_T1_OPTIMIZATION",
+  "h1_reason": "Operational efficiency and truncation reduction are supported, but end-task accuracy regressed 11 cases.",
+  "h1_skill_execution_budget": "PARTIALLY_SUPPORTED",
+  "heldout_reads": 0,
+  "implementation_bug_evidence": "Phase 1G established 80/80 request equivalence except thinking mode; Phase 1I found no contrary artifact evidence.",
+  "implementation_bug_found": "NO",
+  "phase": "SKILLPILOT_PHASE_1I_DEVELOPMENT_TREATMENT_FAILURE_ATTRIBUTION",
+  "primary_t1_failure_mechanism": "INSUFFICIENT_EVIDENCE",
+  "recoveries": 4,
+  "regression_attributions": {
+    "ANSWER_SELECTION_ERROR": 0,
+    "OTHER_OR_UNCLEAR": 15,
+    "OUTPUT_FORMAT_OR_INSTRUCTION_FAILURE": 0,
+    "REASONING_LOSS": 0,
+    "SKILL_APPLICATION_FAILURE": 0
+  },
+  "regressions": 15,
+  "reserve_reads": 0
+}

@@ -1,0 +1,175 @@
+{
+  "phase": "PHASE_3_MODEL_CAPABILITY_UPGRADE",
+  "treatment_id": "P3_T1_V4_PRO_MODEL_UPGRADE",
+  "only_intended_variable": {
+    "path": "model",
+    "baseline": "deepseek-v4-flash",
+    "treatment": "deepseek-v4-pro"
+  },
+  "frozen_pipeline": {
+    "corpus_size": 26262,
+    "retriever": "BM25",
+    "retrieval_top_k": 50,
+    "provider": "topk",
+    "provider_k": 1,
+    "engine": "direct",
+    "official_evaluator": "TheoremQA",
+    "official_sr_agents_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+    "official_source_modifications": 0,
+    "benchmark_modifications": 0
+  },
+  "request_shape": {
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "thinking": {
+      "present": false,
+      "value": null,
+      "policy": "API_DEFAULT"
+    },
+    "reasoning_effort": {
+      "present": false,
+      "value": null,
+      "policy": "API_DEFAULT"
+    },
+    "stop": {
+      "present": false,
+      "value": null
+    },
+    "top_p": {
+      "present": false,
+      "value": null
+    },
+    "tools": {
+      "present": false,
+      "value": null
+    },
+    "response_format": {
+      "present": false,
+      "value": null
+    },
+    "extra_body": {
+      "present": false,
+      "value": null
+    },
+    "provider_endpoint": "https://api.deepseek.com",
+    "provider": "DeepSeek via OpenAI-compatible chat.completions",
+    "engine": "direct",
+    "worker_concurrency": 1,
+    "timeout_policy": "SDK/default client timeout; no per-request timeout argument durably recorded",
+    "retry_policy": {
+      "sdk_default_max_retries": 2,
+      "semantic_retries": "PROHIBITED",
+      "mechanical_retry": "Only after durable transport/provider incident proves no valid completion."
+    }
+  },
+  "input_reuse": {
+    "development_cases": 80,
+    "reuse_frozen_development_subset": "phase1c/input/theoremqa-development-80.json",
+    "reuse_frozen_retrieval": "phase1c/artifacts/retrieval/theoremqa-development80-bm25-top50.json",
+    "selection_policy": "Reuse the recorded frozen top-1 selected skill per case; no retrieval/provider rerun; no new selection."
+  },
+  "thresholds_frozen_before_pro_inference": {
+    "baseline": {
+      "correct": 61,
+      "total": 80,
+      "accuracy": 0.7625
+    },
+    "go": {
+      "correct_at_least": 67,
+      "total": 80,
+      "accuracy_at_least": 0.8375,
+      "net_gain_at_least": 6,
+      "percentage_point_delta_at_least": 7.5
+    },
+    "conditional_go": {
+      "correct": [
+        65,
+        66
+      ],
+      "total": 80,
+      "accuracy_range": [
+        0.8125,
+        0.825
+      ],
+      "net_gain": [
+        4,
+        5
+      ]
+    },
+    "no_go": {
+      "correct_at_most": 64,
+      "total": 80,
+      "accuracy_at_most": 0.8,
+      "net_gain_at_most": 3
+    }
+  },
+  "future_paired_metrics": [
+    "baseline_pass_to_pro_pass",
+    "baseline_pass_to_pro_fail",
+    "baseline_fail_to_pro_pass",
+    "baseline_fail_to_pro_fail",
+    "recoveries",
+    "regressions",
+    "net_gain = recoveries - regressions"
+  ],
+  "future_operational_metrics": [
+    "valid_inference_count",
+    "valid_evaluation_count",
+    "finish_reason",
+    "truncation_count",
+    "latency_median_ms",
+    "latency_mean_ms",
+    "latency_p95_ms",
+    "prompt_tokens",
+    "completion_tokens",
+    "reasoning_tokens_if_exposed",
+    "cache_tokens_if_exposed",
+    "total_tokens",
+    "historical_actual_cost",
+    "normalized_same_tariff_cost_if_durable"
+  ],
+  "future_preflight_policy": {
+    "authorized_in_phase3a": false,
+    "phase3b_limit": 1,
+    "data": "non-benchmark synthetic only",
+    "purposes": [
+      "accessibility",
+      "request compatibility",
+      "response parsing",
+      "telemetry capture"
+    ],
+    "quality_selection_use": "PROHIBITED"
+  },
+  "future_official_run_policy": {
+    "authorized_runs": 1,
+    "population": "frozen Development 80 only",
+    "semantic_retries": "PROHIBITED",
+    "mechanical_retry": "only for a durable transport/provider incident with no valid completion",
+    "never_retry_for": [
+      "wrong answer",
+      "evaluator FAIL",
+      "truncation",
+      "another sample might score better"
+    ]
+  },
+  "cost_normalization_policy": {
+    "baseline_historical_actual_cost": {
+      "value_usd": 0.0442035496,
+      "source": "phase1c/artifacts/baseline-summary.json"
+    },
+    "pro_historical_actual_cost": "UNAVAILABLE_UNTIL_FUTURE_EXECUTION",
+    "baseline_normalized_same_tariff_cost": "UNAVAILABLE_IN_PHASE_3A — Pro common tariff not yet durably captured",
+    "pro_normalized_same_tariff_cost": "UNAVAILABLE_UNTIL_FUTURE_EXECUTION_AND_COMMON_TARIFF_SNAPSHOT",
+    "later_execution_price_snapshot_requirement": "Before Phase 3B, record one dated official price schedule covering both Flash and Pro and retain the exact token/cache formula; do not infer missing cache composition.",
+    "phase3a_spend_usd": 0
+  },
+  "isolation": {
+    "heldout_reads": 0,
+    "reserve_reads": 0,
+    "unused_case_content_reads": 0,
+    "new_api_calls": 0,
+    "new_baseline_runs": 0,
+    "new_treatment_runs": 0,
+    "new_evaluator_runs": 0
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "accuracy_absolute_case_delta": -11,
+  "accuracy_percentage_point_delta": -13.749999999999996,
+  "baseline_accuracy": 0.7625,
+  "baseline_correct": 61,
+  "baseline_truncation_count": 10,
+  "cost": {
+    "actual_estimated_mean_usd": 0.00037982077,
+    "actual_estimated_total_usd": 0.030385661600000002,
+    "normalized_no_cache_mean_usd": 0.00045643325000000004,
+    "normalized_no_cache_total_usd": 0.036514660000000004
+  },
+  "decision_status": "SKILLPILOT_PHASE_1H_R2_NO_GO",
+  "development_n": 80,
+  "heldout_reads": 0,
+  "latency": {
+    "mean_ms": 3510.2816000000003,
+    "median_ms": 2320.105,
+    "p95_ms": 6989.947
+  },
+  "paired_both_fail": 15,
+  "paired_both_pass": 46,
+  "paired_fail_to_pass": 4,
+  "paired_pass_to_fail": 15,
+  "reliability": {
+    "api_incidents": 0,
+    "duplicates": 0,
+    "evaluated_cases": 80,
+    "manual_recovery": 0,
+    "missing": 0,
+    "sdk_retries": 0,
+    "upstream_deepseek_requests": 80,
+    "valid_inference": 80
+  },
+  "reserve_reads": 0,
+  "tokens": {
+    "cache_hit": 44672,
+    "cache_miss": 153601,
+    "completion": 31273,
+    "mean_total_per_case": 2869.325,
+    "prompt": 198273,
+    "total": 229546
+  },
+  "treatment_accuracy": 0.625,
+  "treatment_correct": 50,
+  "treatment_id": "T1_NON_THINKING_EXECUTION",
+  "treatment_truncation_count": 1
+}

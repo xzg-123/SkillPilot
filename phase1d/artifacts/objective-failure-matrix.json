@@ -1,0 +1,36 @@
+{
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "source": "phase1c/artifacts/analysis-input/development-baseline-case-records.jsonl",
+  "development_cases": 80,
+  "correct": 61,
+  "incorrect": 19,
+  "gold_rank_by_outcome": {
+    "rank_1": {"total": 41, "correct": 28, "incorrect": 13, "accuracy": 0.6829268292682927},
+    "rank_2_10": {"total": 17, "correct": 14, "incorrect": 3, "accuracy": 0.8235294117647058},
+    "rank_11_50": {"total": 12, "correct": 10, "incorrect": 2, "accuracy": 0.8333333333333334},
+    "gt_50": {"total": 10, "correct": 9, "incorrect": 1, "accuracy": 0.9}
+  },
+  "gold_in_top1_by_correctness": {
+    "gold_top1_correct": 28,
+    "gold_top1_incorrect": 13,
+    "gold_not_top1_correct": 33,
+    "gold_not_top1_incorrect": 6
+  },
+  "gold_in_top10_by_correctness": {
+    "gold_top10_correct": 42,
+    "gold_top10_incorrect": 16,
+    "gold_not_top10_correct": 19,
+    "gold_not_top10_incorrect": 3
+  },
+  "finish_reason_by_outcome": {
+    "stop": {"total": 70, "correct": 61, "incorrect": 9, "accuracy": 0.8714285714285714},
+    "length": {"total": 10, "correct": 0, "incorrect": 10, "accuracy": 0.0}
+  },
+  "deterministic_failure_attribution": {
+    "D0_GENERATION_TRUNCATED": 10,
+    "D1_GOLD_ACTIVE_TASK_FAILED": 8,
+    "D2_GOLD_AVAILABLE_NOT_ACTIVE": 1,
+    "D3_GOLD_NOT_RETRIEVED": 0,
+    "D4_UNRESOLVED_STATE": 0
+  }
+}

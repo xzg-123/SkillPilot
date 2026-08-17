@@ -1,0 +1,110 @@
+{
+  "B0": {
+    "total_tokens": 90227,
+    "input_tokens": 50295,
+    "output_tokens": 39932,
+    "reasoning_tokens": null,
+    "reasoning_tokens_status": "not exposed by telemetry schema",
+    "truncation_count": 4,
+    "api_attempts_observed": 40,
+    "candidate_generation_cost": {
+      "historical_actual_usd": 0.016290484,
+      "same_tariff_normalized_usd": 0.01822226
+    },
+    "verifier_cost": {
+      "historical_actual_usd": 0,
+      "same_tariff_normalized_usd": 0
+    },
+    "total_arm_cost": {
+      "historical_actual_usd": 0.016290484,
+      "same_tariff_normalized_usd": 0.01822226
+    },
+    "latency_seconds": {
+      "median": 3.9527145,
+      "mean": 9.052320225,
+      "p95": 31.976862
+    },
+    "same_tariff_normalized_multiplier_vs_B0": 1.0
+  },
+  "B1": {
+    "total_tokens": 282135,
+    "input_tokens": 239160,
+    "output_tokens": 42975,
+    "reasoning_tokens": null,
+    "reasoning_tokens_status": "not exposed by telemetry schema",
+    "truncation_count": 4,
+    "api_attempts_observed": 40,
+    "candidate_generation_cost": {
+      "historical_actual_usd": 0.0403874128,
+      "same_tariff_normalized_usd": 0.04551540000000002
+    },
+    "verifier_cost": {
+      "historical_actual_usd": 0,
+      "same_tariff_normalized_usd": 0
+    },
+    "total_arm_cost": {
+      "historical_actual_usd": 0.0403874128,
+      "same_tariff_normalized_usd": 0.04551540000000002
+    },
+    "latency_seconds": {
+      "median": 5.06555,
+      "mean": 10.120743925,
+      "p95": 32.773472
+    },
+    "same_tariff_normalized_multiplier_vs_B0": 2.4977911631158825
+  },
+  "B2": {
+    "total_tokens": 294099,
+    "input_tokens": 160631,
+    "output_tokens": 133468,
+    "reasoning_tokens": null,
+    "reasoning_tokens_status": "not exposed by telemetry schema",
+    "truncation_count": 13,
+    "api_attempts_observed": 127,
+    "candidate_generation_cost": {
+      "historical_actual_usd": 0.036037248800000025,
+      "same_tariff_normalized_usd": 0.05547794000000001
+    },
+    "verifier_cost": {
+      "historical_actual_usd": 0.00438144,
+      "same_tariff_normalized_usd": 0.00438144
+    },
+    "total_arm_cost": {
+      "historical_actual_usd": 0.040418688800000026,
+      "same_tariff_normalized_usd": 0.05985938000000001
+    },
+    "latency_seconds": {
+      "median": 13.192751999999999,
+      "mean": 32.693437349999996,
+      "p95": 108.19294599999999
+    },
+    "same_tariff_normalized_multiplier_vs_B0": 3.2849591653285604
+  },
+  "B3": {
+    "total_tokens": 872921,
+    "input_tokens": 745612,
+    "output_tokens": 127309,
+    "reasoning_tokens": null,
+    "reasoning_tokens_status": "not exposed by telemetry schema",
+    "truncation_count": 14,
+    "api_attempts_observed": 125,
+    "candidate_generation_cost": {
+      "historical_actual_usd": 0.036082849600000015,
+      "same_tariff_normalized_usd": 0.1334443600000001
+    },
+    "verifier_cost": {
+      "historical_actual_usd": 0.0064297856000000006,
+      "same_tariff_normalized_usd": 0.006587840000000001
+    },
+    "total_arm_cost": {
+      "historical_actual_usd": 0.04251263520000002,
+      "same_tariff_normalized_usd": 0.1400322000000001
+    },
+    "latency_seconds": {
+      "median": 13.465025,
+      "mean": 31.34180405,
+      "p95": 101.69389999999999
+    },
+    "same_tariff_normalized_multiplier_vs_B0": 7.684677970789578
+  }
+}

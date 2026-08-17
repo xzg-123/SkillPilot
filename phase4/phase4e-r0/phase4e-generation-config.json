@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4-flash",
+  "provider": "https://api.deepseek.com",
+  "engine": "SR-Agents DirectEngine",
+  "temperature": 0.7,
+  "max_tokens": 4096,
+  "thinking": "API_DEFAULT_ENABLED; no explicit provider thinking field",
+  "worker_concurrency": 1,
+  "sdk_max_retries": 2,
+  "semantic_retries": 0,
+  "candidate_count_for_B2_B3": 3,
+  "candidate_independence": "each is a separate call with no candidate visibility"
+}

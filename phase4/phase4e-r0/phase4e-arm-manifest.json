@@ -1,0 +1,11 @@
+{
+  "phase": "4E-R0",
+  "arms": {
+    "B0": {"retrieval":"official BM25 Top50 -> expose rank 1 only","execution":"single frozen DirectEngine generation"},
+    "B1": {"retrieval":"official BM25 Top50 -> expose ranks 1,2,3 in exact order","execution":"single frozen DirectEngine generation"},
+    "B2": {"retrieval":"official BM25 Top50 -> expose rank 1 only","execution":"three independent frozen generations; frozen consensus gate; verifier only on all-disagree"},
+    "B3": {"retrieval":"official BM25 Top50 -> expose ranks 1,2,3 in exact order","execution":"three independent frozen generations; frozen consensus gate; verifier only on all-disagree"}
+  },
+  "prohibited_arms": ["B4 and all later variants"],
+  "bm25": {"corpus_size":26262,"top50":true,"parameters":"official frozen implementation, unchanged"}
+}

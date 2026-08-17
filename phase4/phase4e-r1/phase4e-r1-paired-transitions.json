@@ -1,0 +1,29 @@
+{
+  "B1_vs_B0": {
+    "PASS_TO_PASS": 30,
+    "PASS_TO_FAIL": 1,
+    "FAIL_TO_PASS": 0,
+    "FAIL_TO_FAIL": 9,
+    "recoveries": 0,
+    "regressions": 1,
+    "paired_net_gain": -1
+  },
+  "B2_vs_B0": {
+    "PASS_TO_PASS": 31,
+    "PASS_TO_FAIL": 0,
+    "FAIL_TO_PASS": 1,
+    "FAIL_TO_FAIL": 8,
+    "recoveries": 1,
+    "regressions": 0,
+    "paired_net_gain": 1
+  },
+  "B3_vs_B0": {
+    "PASS_TO_PASS": 31,
+    "PASS_TO_FAIL": 0,
+    "FAIL_TO_PASS": 0,
+    "FAIL_TO_FAIL": 9,
+    "recoveries": 0,
+    "regressions": 0,
+    "paired_net_gain": 0
+  }
+}

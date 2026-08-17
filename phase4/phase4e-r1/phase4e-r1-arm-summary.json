@@ -1,0 +1,50 @@
+{
+  "B0": {
+    "correct": 31,
+    "total": 40,
+    "accuracy_percent": 77.5,
+    "delta_correct_vs_B0": 0,
+    "delta_pp_vs_B0": 0.0,
+    "logical_cases_expected": 40,
+    "logical_cases_completed": 40,
+    "api_errors": 0,
+    "semantic_retries": 0,
+    "evaluator_completeness": 40
+  },
+  "B1": {
+    "correct": 30,
+    "total": 40,
+    "accuracy_percent": 75.0,
+    "delta_correct_vs_B0": -1,
+    "delta_pp_vs_B0": -2.5,
+    "logical_cases_expected": 40,
+    "logical_cases_completed": 40,
+    "api_errors": 0,
+    "semantic_retries": 0,
+    "evaluator_completeness": 40
+  },
+  "B2": {
+    "correct": 32,
+    "total": 40,
+    "accuracy_percent": 80.0,
+    "delta_correct_vs_B0": 1,
+    "delta_pp_vs_B0": 2.5,
+    "logical_cases_expected": 40,
+    "logical_cases_completed": 40,
+    "api_errors": 0,
+    "semantic_retries": 0,
+    "evaluator_completeness": 40
+  },
+  "B3": {
+    "correct": 31,
+    "total": 40,
+    "accuracy_percent": 77.5,
+    "delta_correct_vs_B0": 0,
+    "delta_pp_vs_B0": 0.0,
+    "logical_cases_expected": 40,
+    "logical_cases_completed": 40,
+    "api_errors": 0,
+    "semantic_retries": 0,
+    "evaluator_completeness": 40
+  }
+}

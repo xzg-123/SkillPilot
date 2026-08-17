@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/xiaojinying/SkillSight.git",
+  "commit": "0e3ac863a161501a46149c46f59ddf7960e2c71f",
+  "checkout_mode": "detached",
+  "lock_source": "phase4/skillsight/upstream/requirements.txt",
+  "dependency_pins": {
+    "torch": "2.6.0",
+    "sentence-transformers": "5.5.1",
+    "numpy": "2.4.6",
+    "huggingface-hub": "1.16.1",
+    "tqdm": "4.67.1"
+  },
+  "mutated_upstream_files": false
+}

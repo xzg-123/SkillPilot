@@ -1,0 +1,25 @@
+{
+  "artifact_type": "PHASE_3B_NON_BENCHMARK_SYNTHETIC_CANARY",
+  "benchmark_content_used": false,
+  "canary_status": "CANARY_PASS",
+  "executed": true,
+  "finish_reason": "stop",
+  "http_success": true,
+  "model": "deepseek-v4-pro",
+  "request_shape": {
+    "extra_body_present": false,
+    "max_tokens": 4096,
+    "model": "deepseek-v4-pro",
+    "reasoning_effort_present": false,
+    "response_format_present": false,
+    "stop_present": false,
+    "temperature": 0.7,
+    "thinking_present": false,
+    "tools_present": false,
+    "top_p_present": false
+  },
+  "response_content_persisted": false,
+  "response_id_present": true,
+  "timestamp_utc": "2026-08-16T11:47:14.455555+00:00",
+  "valid_completion_present": true
+}

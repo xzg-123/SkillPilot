@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "expected_development_slots": 80,
+  "valid_inference_count": 80,
+  "valid_evaluation_count": 80,
+  "unique_logical_cases": 80,
+  "all_request_models_pro": true,
+  "all_selected_skills_match_frozen_baseline": true,
+  "all_telemetry_mapped_to_case_ids": true,
+  "attempt_history_complete": true,
+  "development_attempts": 80,
+  "canary_attempts": 1,
+  "development_http_200": 80,
+  "semantic_request_drift": "NONE — Phase 3A 80/80 witness is reused; official CLI invocation omitted --thinking and has no reasoning-effort argument.",
+  "unauthorized_api_parameters": "NONE OBSERVED",
+  "retry_history": {
+    "semantic_retries": 0,
+    "mechanical_retries": 0
+  },
+  "source_hashes": {
+    "inference": "52feb0f97a00bc1c805b7811fa1e6941f0966a313c9de98e65bfb088eb0fd0f7",
+    "evaluation": "97bc3d7d99e9139a393d684a982b600d2c3233d6f248e66829235edb2b806a4f",
+    "raw_telemetry": "a5468d067658e82f00df348c02f473ca5599343f5efd249ded91b7362c6d637e",
+    "phase3a_equivalence": "010849f09c791d5a802d4bc4bab67cfaf4c3518823f3352cde7fc2eca8429157"
+  }
+}

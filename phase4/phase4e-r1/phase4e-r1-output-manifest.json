@@ -1,0 +1,54 @@
+{
+  "status": "FROZEN_COMPLETE_PRE_EVALUATION",
+  "design40_sha256": "d9eb08b1b64547c5c5bf0302fa2a536af20128f6593fad80c4a4da2deaf19117",
+  "arms": {
+    "B0": {
+      "logical_cases_expected": 40,
+      "logical_cases_completed": 40,
+      "candidate_generation_calls": 40,
+      "verifier_calls": 0,
+      "missing_final_outputs": 4
+    },
+    "B1": {
+      "logical_cases_expected": 40,
+      "logical_cases_completed": 40,
+      "candidate_generation_calls": 40,
+      "verifier_calls": 0,
+      "missing_final_outputs": 4
+    },
+    "B2": {
+      "logical_cases_expected": 40,
+      "logical_cases_completed": 40,
+      "candidate_generation_calls": 120,
+      "verifier_calls": 7,
+      "missing_final_outputs": 2
+    },
+    "B3": {
+      "logical_cases_expected": 40,
+      "logical_cases_completed": 40,
+      "candidate_generation_calls": 120,
+      "verifier_calls": 5,
+      "missing_final_outputs": 2
+    }
+  },
+  "artifacts": {
+    "B0": {
+      "outputs.jsonl": "14790c8b04ec53738cb69cfc03e73ff891c35f0ee8f7c9d3088a8215ebcbfe59",
+      "telemetry.jsonl": "876dabf57c0625f4284654b9e5a53ed0e65f3efa33d3443b4c5a2e9909e0ceec"
+    },
+    "B1": {
+      "outputs.jsonl": "0c72cad327e93df01d9a49d52c9f9c467eaf2f323a9b4970d7911d5c84b4ed03",
+      "telemetry.jsonl": "72bd1ca36d076919eee5de28d443eb0e1c2677e890c255487df0db11de7d8726"
+    },
+    "B2": {
+      "outputs.jsonl": "939a58ad8441f35e0e2ecfc20d0fb75160931ee00bcee972a368f1440a3ae438",
+      "telemetry.jsonl": "ae0246e4adbeebc4024cf9c898280011cecde2506818b8944923f391b10e90e5"
+    },
+    "B3": {
+      "outputs.jsonl": "ed7dac2c22ecab5cef5dd0a0d040488a276704033cdc32b0d606e1bb0949e789",
+      "telemetry.jsonl": "99dc9a5546f57eea472addd758d33b83048ec0c1400bae51c4a0fb4933597fbf"
+    }
+  },
+  "generation_complete_before_evaluation": true,
+  "semantic_retries": 0
+}

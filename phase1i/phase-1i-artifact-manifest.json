@@ -1,0 +1,24 @@
+{
+  "artifacts": [
+    {
+      "path": "phase-1i-transition-attribution.jsonl",
+      "sha256": "0917482dbb7d381cc560da14cf6c7f5205421915385d6ca7964579c4390af831",
+      "size": 43259
+    },
+    {
+      "path": "phase-1i-truncation-causal-analysis.json",
+      "sha256": "37525b2627cb950c7176aae60160f7b1e266e880564354e84fa54a77b5cf55cb",
+      "size": 360
+    },
+    {
+      "path": "phase-1i-routing-interaction-analysis.json",
+      "sha256": "78bcfa2893653b4fbfd0682fda3c3820f0a5b3a25624ecc612447396dbc12392",
+      "size": 1324
+    },
+    {
+      "path": "phase-1i-treatment-failure-summary.json",
+      "sha256": "a914f7cc658722556c3d0a38947313c0dcfc69fa57e304f7a76ddd1b65864b22",
+      "size": 867
+    }
+  ]
+}

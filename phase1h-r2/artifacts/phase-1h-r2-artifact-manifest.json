@@ -1,0 +1,17 @@
+{
+  "phase": "SKILLPILOT_PHASE_1H_R2_AUTHENTICATION_RECOVERY_GATE",
+  "status": "SKILLPILOT_PHASE_1H_R2_AUTH_GATE_PASS",
+  "self_hash_excluded": "The manifest cannot contain its own final hash without a circular dependency.",
+  "artifacts": [
+    {"relative_path":"phase0r/telemetry/deepseek_telemetry_proxy.py","byte_size":10845,"sha256":"c3db310ee072c845202099e5a8944024637b7d3bbc5f27133496c0f405b56081"},
+    {"relative_path":"phase1h-r2/run_auth_offline_gate.py","byte_size":5783,"sha256":"55ebb5cbd226d091323cda71061b3f53665fe2c0837a937ada21a0471eab278e"},
+    {"relative_path":"phase1h-r2/run_auth_canary.py","byte_size":1556,"sha256":"204e8ecb089c240996ae36d95150f8680fb119a3429fd8fbb2045feada6f145c"},
+    {"relative_path":"phase1h-r2/artifacts/phase-1h-r2-auth-chain-audit.json","byte_size":434,"sha256":"34473a29d6ad855e9f78fb6e38fe44e9a90908cc7a8ea0eed4ca465ccec0e778"},
+    {"relative_path":"phase1h-r2/artifacts/phase-1h-r2-header-forwarding-test.json","byte_size":307,"sha256":"4c1651c31b99a26378864f61881a041104d81b5db2fe3c5657c86dc875371caa"},
+    {"relative_path":"phase1h-r2/artifacts/phase-1h-r2-auth-canary.json","byte_size":219,"sha256":"8ff6bfad774d36b381321ce98c4ea083957f67b51c89b9b3cb8a9e2d0c668f62"},
+    {"relative_path":"phase1h-r2/artifacts/phase-1h-r2-offline-proxy-telemetry.jsonl","byte_size":358,"sha256":"9c76ccadf9f831a6907a53f615577f1522868d934042304890074a6121739c14"},
+    {"relative_path":"phase1h-r2/artifacts/phase-1h-r2-auth-canary-telemetry.jsonl","byte_size":398,"sha256":"6b33e6ecd1312ac1263058ea40e686796141cf1516768e1582fec49dc24fb87c"},
+    {"relative_path":"phase1h-r2/artifacts/phase-1h-r2-integrity-report.json","byte_size":753,"sha256":"5d148a7c7731967bc31f1225c650d7f77ef1cbe512a4d96c834c3fa5cb4fbccc"},
+    {"relative_path":"phase1h-r2/PHASE_1H_R2_AUTHENTICATION_RECOVERY_GATE.md","byte_size":758,"sha256":"ead836c149bc819838fc674856eed8d74a842d26b37726affa0f6da14e06567a"}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "development_cases": 80,
+  "failures": 19,
+  "generation_truncation": {
+    "count": 10,
+    "share_of_failures": 0.5263157894736842,
+    "share_of_development": 0.125,
+    "routing_rank_distribution": {"rank_1": 5, "rank_2_10": 2, "rank_11_50": 2, "gt_50": 1},
+    "completion_tokens": 40960,
+    "baseline_completion_tokens": 86557,
+    "share_of_baseline_completion_tokens": 0.4732141825617801,
+    "median_latency_ms": 37496.2395,
+    "mean_latency_ms": 37696.4319,
+    "extracted_answer_empty": 8,
+    "extracted_answer_non_empty": 2
+  },
+  "normal_stop_semantic_attribution": {
+    "reviewed_cases": 9,
+    "labels_all_confidence": {"S1_SKILL_APPLICATION_ERROR": 0, "S2_FINAL_ANSWER_ERROR": 0, "S3_OUTPUT_EXTRACTION_OR_FORMAT_MISMATCH": 2, "S4_ROUTING_SELECTION_FAILURE": 1, "S5_GOLD_SKILL_SCOPE_OR_QUALITY_GAP": 0, "S6_OTHER_MODEL_EXECUTION_FAILURE": 0, "S7_UNRESOLVED": 6},
+    "confidence": {"HIGH": 3, "MEDIUM": 4, "LOW": 2},
+    "high_or_medium_product_distribution": {"S1_SKILL_APPLICATION_ERROR": 0, "S2_FINAL_ANSWER_ERROR": 0, "S3_OUTPUT_EXTRACTION_OR_FORMAT_MISMATCH": 2, "S4_ROUTING_SELECTION_FAILURE": 1, "S5_GOLD_SKILL_SCOPE_OR_QUALITY_GAP": 0, "S6_OTHER_MODEL_EXECUTION_FAILURE": 0, "S7_UNRESOLVED": 4},
+    "low_confidence_unresolved_for_product_decision": 2
+  },
+  "routing_and_outcome": {
+    "gold_rank_1": {"total": 41, "correct": 28, "accuracy": 0.6829268292682927, "failures": 13},
+    "gold_rank_not_1": {"total": 39, "correct": 33, "accuracy": 0.8461538461538461, "failures": 6},
+    "objective_nontruncated_routing_states": {"D2_GOLD_AVAILABLE_NOT_ACTIVE": 1, "D3_GOLD_NOT_RETRIEVED": 0},
+    "semantically_supported_routing_selection_failures": 1,
+    "routing_as_primary_bottleneck": "NOT_SUPPORTED",
+    "dominant_observed_failure_class": "GENERATION_TRUNCATED"
+  },
+  "product_hypothesis_readiness": "READY",
+  "treatment_recommendation": null
+}

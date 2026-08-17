@@ -1,0 +1,34 @@
+{
+  "schema_name": "skillpilot_development_baseline_per_case_v1",
+  "scope": "Development only; populate only after the formal B0 baseline completes",
+  "semantic_failure_labels_allowed": false,
+  "required_fields": [
+    "instance_id",
+    "gold_skill_ids",
+    "gold_rank",
+    "top1_retrieved_skill_id",
+    "gold_in_top1",
+    "gold_in_top10",
+    "raw_model_output_reference",
+    "extracted_answer",
+    "correct",
+    "upstream_latency_ms",
+    "prompt_tokens",
+    "prompt_cache_hit_tokens",
+    "prompt_cache_miss_tokens",
+    "completion_tokens",
+    "total_tokens",
+    "actual_estimated_cost_usd",
+    "normalized_no_cache_cost_usd",
+    "error_or_incident_status"
+  ],
+  "derivation_contract": {
+    "gold_rank": "rank in complete persisted BM25 top-50 list; use >50 when absent",
+    "top1_retrieved_skill_id": "rank-1 skill in BM25 artifact",
+    "gold_in_top1": "any Gold skill has rank 1",
+    "gold_in_top10": "any Gold skill has rank <=10",
+    "raw_model_output_reference": "path and record offset; do not duplicate raw output into analysis summary",
+    "actual_estimated_cost_usd": "frozen pricing snapshot with actual cache hit/miss/output counts",
+    "normalized_no_cache_cost_usd": "frozen pricing snapshot with all prompt tokens priced at cache-miss rate plus output"
+  }
+}

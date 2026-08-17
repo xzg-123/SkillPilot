@@ -1,0 +1,8 @@
+{
+  "artifact_type": "INFRASTRUCTURE_AUTH_CANARY_NOT_BENCHMARK",
+  "authentication_error": false,
+  "executed": true,
+  "http_success": true,
+  "model": "deepseek-v4-flash",
+  "valid_completion_present": true
+}

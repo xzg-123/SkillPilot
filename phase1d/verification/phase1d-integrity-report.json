@@ -1,0 +1,31 @@
+{
+  "phase": "SKILLPILOT_PHASE_1D_DEVELOPMENT_FAILURE_ANALYSIS",
+  "status": "PASS",
+  "canonical_phase1c_hashes_verified": {
+    "development_working_subset": true,
+    "retrieval_artifact": true,
+    "inference_artifact": true,
+    "evaluation_artifact": true,
+    "telemetry_artifact": true,
+    "joined_case_records": true,
+    "baseline_summary": true
+  },
+  "joined_records": 80,
+  "correct": 61,
+  "incorrect": 19,
+  "attribution_records": 19,
+  "attribution_unique_instance_ids": 19,
+  "missing_failure_attributions": 0,
+  "unexpected_attributions": 0,
+  "deterministic_rule_mismatches": 0,
+  "normal_stop_failures_semantically_reviewed": 9,
+  "truncated_failures_not_semantically_attributed": 10,
+  "heldout_reads": 0,
+  "reserve_reads": 0,
+  "deepseek_api_calls": 0,
+  "official_source_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+  "official_source_modifications": 0,
+  "benchmark_modifications": 0,
+  "official_source_worktree_clean": true,
+  "phase1c_artifacts_replaced_or_regenerated": false
+}

@@ -1,0 +1,35 @@
+{
+  "phase": "4C",
+  "status": "PHASE_4C_INTERRUPTED_ISOLATION_VIOLATION",
+  "formal_winner": null,
+  "execution_stopped_before_design40": true,
+  "incident": {
+    "classification": "PRE_DESIGN_SEMANTIC_ISOLATION_VIOLATION",
+    "timestamp_local": "2026-08-16",
+    "description": "While diagnosing a pre-Design import failure, a broad source search under phase4/skillsight printed non-Design benchmark question text from the vendored third_party test tree to the terminal. The Phase 4C contract permits semantic reads only of exact Architecture Design40; therefore the experiment cannot retain its required isolation certification.",
+    "remediation": "None performed. The run is stopped rather than repaired, restarted, or continued. No Design40 question was opened and no inference/evaluation was executed."
+  },
+  "counters": {
+    "DEEPSEEK_CALLS": 0,
+    "DESIGN_BENCHMARK_RUNS": 0,
+    "DESIGN_UNIQUE_SEMANTIC_CASES_READ": 0,
+    "ARCHITECTURE_DEV_SEMANTIC_READS": 0,
+    "PRIMARY_HELDOUT_READS": 0,
+    "RESERVE_READS": 0,
+    "ARCHITECTURE_SEALED_READS": 0,
+    "B0_CANDIDATE_CALLS": 0,
+    "A1_CANDIDATE_CALLS": 0,
+    "A2_CANDIDATE_CALLS": 0,
+    "A2_VERIFIER_CALLS": 0,
+    "A3_CANDIDATE_CALLS": 0,
+    "A3_VERIFIER_CALLS": 0
+  },
+  "preprocessing": {
+    "status": "NOT_COMPLETED",
+    "first_attempt_error": "ImportError: load_or_build_text_model imported from upstream.cache instead of frozen upstream.text_model",
+    "full_corpus_embeddings_written": false
+  },
+  "design_outputs_written": false,
+  "official_evaluation_run": false,
+  "decision": "No Phase 4C product decision or Architecture V2 winner may be calculated. Product review is required before any new, separately authorized run."
+}

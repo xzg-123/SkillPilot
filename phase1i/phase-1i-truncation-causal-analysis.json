@@ -1,0 +1,7 @@
+{
+  "baseline_truncated_cases": 10,
+  "baseline_truncated_to_treatment_fail": 9,
+  "baseline_truncated_to_treatment_pass": 1,
+  "causal_conclusion": "Only the observed truncated-to-pass cases are end-task recoveries; removal of truncation is not sufficient evidence of recovery for the remainder.",
+  "treatment_truncated_among_baseline_truncated": 1
+}

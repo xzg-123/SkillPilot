@@ -1,0 +1,67 @@
+{
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "dataset": "theoremqa",
+  "split": "development",
+  "expected_cases": 80,
+  "valid_inference_cases": 80,
+  "evaluated_cases": 80,
+  "routing": {
+    "recall_at_1": 0.5125,
+    "recall_at_10": 0.725,
+    "ndcg_at_10": 0.615948362888223,
+    "secondary_metrics": {
+      "Recall@1": 0.5125,
+      "nDCG@1": 0.5125,
+      "Recall@5": 0.675,
+      "nDCG@5": 0.600325841431604,
+      "Recall@10": 0.725,
+      "nDCG@10": 0.615948362888223,
+      "Recall@50": 0.875,
+      "nDCG@50": 0.6511611402443087
+    }
+  },
+  "product": {
+    "accuracy": 0.7625,
+    "correct": 61,
+    "total": 80
+  },
+  "reliability": {
+    "completion_rate": 1.0,
+    "logical_case_count": 80,
+    "upstream_http_attempts": 80,
+    "successful_http_attempts": 80,
+    "failed_http_attempts": 0,
+    "api_incidents": 0,
+    "http_429_count": 0,
+    "http_5xx_count": 0,
+    "transport_failure_count": 0,
+    "sdk_retry_count": 0,
+    "sdk_retry_count_status": "RECOVERABLE",
+    "manual_recovery_count": 0
+  },
+  "latency": {
+    "unit": "ms",
+    "aggregation_method": "median=statistics.median; p95=nearest-rank ceil(0.95*n) on ascending successful per-logical-case latency",
+    "median_ms": 4175.012,
+    "p95_ms": 37684.835,
+    "mean_ms": 10613.025775
+  },
+  "tokens": {
+    "prompt": 204593,
+    "cache_hit": 63232,
+    "cache_miss": 141361,
+    "completion": 86557,
+    "total": 291150,
+    "mean_total_per_case": 3639.375
+  },
+  "cost": {
+    "pricing_snapshot": "../../phase0r/telemetry/deepseek-v4-flash-pricing-snapshot.json",
+    "actual_estimated_total_usd": 0.0442035496,
+    "actual_estimated_mean_usd": 0.00055254437,
+    "normalized_no_cache_total_usd": 0.05287898,
+    "normalized_no_cache_mean_usd": 0.00066098725
+  },
+  "thinking_mode": "API_DEFAULT_ENABLED",
+  "manual_recovery_count": 0,
+  "semantic_failure_attribution_included": false
+}

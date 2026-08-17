@@ -1,0 +1,18 @@
+{
+  "status": "PASS_PRE_SEMANTIC_ACCESS",
+  "design40_id_hash": "d9eb08b1b64547c5c5bf0302fa2a536af20128f6593fad80c4a4da2deaf19117",
+  "design40_count": 40,
+  "corpus_count": 26262,
+  "tool_bearing_corpus_skills": 55,
+  "bm25": {
+    "k1": 1.5,
+    "b": 0.75,
+    "top_k": 50
+  },
+  "protected_semantic_reads": {
+    "ARCHITECTURE_DEV80": 0,
+    "PRIMARY_HELDOUT79": 0,
+    "RESERVE40": 0,
+    "ARCHITECTURE_SEALED427": 0
+  }
+}

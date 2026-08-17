@@ -1,0 +1,76 @@
+{
+  "phase": "SKILLPILOT_PHASE_1E_PRODUCT_HYPOTHESIS_FREEZE",
+  "status": "SKILLPILOT_PHASE_1E_PASS",
+  "product_problem": {
+    "id": "P1_SKILL_EXECUTION_BUDGET_FAILURE",
+    "observed_failure_mode": "GENERATION_TRUNCATED",
+    "development_failures": 19,
+    "generation_truncation_count": 10,
+    "generation_truncation_share_of_failures": 0.5263157894736842,
+    "mechanism_proven": false
+  },
+  "product_hypothesis": {
+    "id": "H1_SKILL_EXECUTION_BUDGET",
+    "statement": "A minimal intervention that makes execution of an activated Skill more focused and budget-efficient, without changing retrieval quality, model identity, benchmark, or evaluator, should reduce generation-truncation failures and improve downstream task success while improving or preserving latency and token/cost efficiency.",
+    "implementation_selected": false,
+    "causality_established": false
+  },
+  "non_claims": {
+    "recall_at_1_is_target": false,
+    "wrong_routing_caused_truncation": false,
+    "longer_max_tokens_would_solve_problem": false,
+    "thinking_mode_inherently_bad": false,
+    "all_truncated_cases_would_become_correct": false
+  },
+  "cohorts_and_metrics": {
+    "formal_development_denominator": 80,
+    "primary_diagnostic_cohort": "D0_GENERATION_TRUNCATED",
+    "primary_diagnostic_cohort_count": 10,
+    "primary_metric": {"name": "END_TASK_ACCURACY", "baseline_correct": 61, "baseline_denominator": 80, "baseline_value": 0.7625},
+    "diagnostic_metric": {"name": "GENERATION_TRUNCATION_COUNT", "definition": "Count of Development logical cases with finish_reason == length", "baseline_value": 10}
+  },
+  "routing_guardrail": {
+    "frozen_retrieval_artifact_preserved": true,
+    "metrics_identical_by_construction": ["Recall@1", "Recall@10", "nDCG@10"],
+    "retrieval_modification_is_h1": false
+  },
+  "operational_guardrails": {
+    "completion_rate_required": "80/80",
+    "api_incidents": "No material infrastructure regression",
+    "normalized_no_cache_cost": "Must not materially worsen",
+    "latency": ["median", "p95", "mean"],
+    "tokens": ["prompt", "completion", "total", "mean_per_case"]
+  },
+  "expected_observable_effects": {
+    "primary": "Development accuracy > 61/80",
+    "diagnostic": "Generation truncation count < 10",
+    "preferred": ["lower completion-token consumption", "improved p95 latency", "lower normalized no-cache cost"]
+  },
+  "development_decision_rules": {
+    "go": {"minimum_correct": 65, "denominator": 80, "minimum_delta_correct": 4, "completion_rate": "80/80", "no_material_infrastructure_blocker": true},
+    "conditional_go": {"correct_values": [63, 64], "delta_correct_values": [2, 3], "requires": ["clear generation-truncation reduction", "no material latency/cost regression"]},
+    "no_go": ["accuracy improvement <= +1 correct case", "accuracy declines", "material latency/token/cost regression", "mechanism does not affect target execution-budget behavior"]
+  },
+  "heldout_decision_rules": {
+    "content_read_in_phase_1e": false,
+    "primary_population": "PRIMARY_UNEXPOSED_HELDOUT_METRIC",
+    "primary_denominator": 79,
+    "excluded_prior_exposure_case": "theoremqa_00009",
+    "full_frozen_heldout_denominator": 80,
+    "go": {"minimum_delta_correct": 4, "requires": ["no major completion/reliability regression", "no clearly unacceptable latency/token/cost regression"]},
+    "conditional_go": {"delta_correct_values": [2, 3], "requires": ["supportive truncation improvement", "supportive operational improvement"]},
+    "no_go": "<= +1 case or negative accuracy delta"
+  },
+  "resume_metric_rule": "Future X -> Y resume metrics must use only PRIMARY_UNEXPOSED_HELDOUT_METRIC from the 79-case comparison.",
+  "integrity": {
+    "phase1c_canonical_hashes_unchanged": true,
+    "phase1d_frozen_input_hashes_snapshotted": true,
+    "heldout_content_reads": 0,
+    "reserve_content_reads": 0,
+    "deepseek_calls": 0,
+    "official_source_modifications": 0,
+    "benchmark_modifications": 0,
+    "official_source_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+    "official_worktree_clean": true
+  }
+}

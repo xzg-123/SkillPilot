@@ -1,0 +1,22 @@
+{
+  "phase": "SKILLPILOT_PHASE_1H_FORMAL_DEVELOPMENT_TREATMENT",
+  "gate_status": "SKILLPILOT_PHASE_1H_BLOCKED_RUNTIME_INCOMPLETE",
+  "self_hash_excluded": "The manifest cannot contain its own final hash without a circular dependency.",
+  "artifacts": [
+    {
+      "relative_path": "phase1h/artifacts/phase-1h-treatment-inference.jsonl",
+      "byte_size": 52240,
+      "sha256": "c3ce8ef853a399928514226763be0dd46c07a4fc8561441b313c0923890acc69"
+    },
+    {
+      "relative_path": "phase1h/artifacts/phase-1h-runtime-blocked-report.json",
+      "byte_size": 1619,
+      "sha256": "da88e31be4fd43bcbab7fa0627e1644d5bd271b7817c88562284135c85dc5e5e"
+    },
+    {
+      "relative_path": "phase1h/PHASE_1H_FORMAL_DEVELOPMENT_TREATMENT.md",
+      "byte_size": 1026,
+      "sha256": "10ad147f6e107f3ee62c9f4d5476af1c2992a0df8d9aa81f11e6e49fbe294dc6"
+    }
+  ]
+}

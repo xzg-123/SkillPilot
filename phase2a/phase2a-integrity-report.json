@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "scope": "DEVELOPMENT_ONLY_READ_ONLY",
+  "checks": {
+    "development_cases_exactly_80": true,
+    "baseline_pass_exactly_61": true,
+    "baseline_fail_exactly_19": true,
+    "development_case_ids_unique": true,
+    "development_ids_match_frozen_split": true,
+    "all_failures_map_to_inference": true,
+    "all_failures_map_to_official_evaluation": true,
+    "retrieval_recoverable_for_all_cases": true,
+    "completions_recoverable_for_all_cases": true,
+    "telemetry_recoverable_for_all_cases": true,
+    "source_ids_consistent": true,
+    "heldout_reads": 0,
+    "reserve_reads": 0,
+    "new_api_calls": 0,
+    "new_treatment_runs": 0
+  },
+  "evidence_limitations": [
+    "Nine length-finished failures have no or insufficient visible completion text; they remain INSUFFICIENT_EVIDENCE unless a correct pre-truncation path is visible."
+  ],
+  "source_artifacts": {
+    "phase1a/development-ids.json": {
+      "sha256": "aa495ad419ef101898cef302d938ed8226d563cffa76ae2d7bd226485d851fe0",
+      "bytes": 13285
+    },
+    "phase1c/input/theoremqa-development-80.json": {
+      "sha256": "dd9904b02fc83e9949bf816ab9dd77690f9e87aee7c49f36014b3394e37218fd",
+      "bytes": 36719
+    },
+    "phase1c/artifacts/retrieval/theoremqa-development80-bm25-top50.json": {
+      "sha256": "5056225f498f59513e5603556de0c11985d91d00c27310ae2d74388e7321282d",
+      "bytes": 405587
+    },
+    "phase1c/artifacts/inference/theoremqa-development80-bm25-top1-direct.jsonl": {
+      "sha256": "9d6bd9c3566fb48f2719113a6917987507fa315d2aac624628a788ee7cde196e",
+      "bytes": 23608
+    },
+    "phase1c/artifacts/evaluation/theoremqa-development80-bm25-top1-direct.json": {
+      "sha256": "22f3252c4eff5b173af69c54750e2f08619712d2efb6d35e78e98d734af2bd95",
+      "bytes": 19621
+    },
+    "phase1c/artifacts/telemetry/deepseek-v4-flash-development80.jsonl": {
+      "sha256": "f8b2090fd1da5aab1d10cb03311f2d7874c9d6e3eb385c559c9c92d4242d8739",
+      "bytes": 32448
+    },
+    "phase1c/artifacts/analysis-input/development-baseline-case-records.jsonl": {
+      "sha256": "03c1b1193b2aacc7eda0aada51bfc346d9ccc20795118cb394d079de73eb2747",
+      "bytes": 52752
+    },
+    "phase1c/artifacts/baseline-summary.json": {
+      "sha256": "a5a880fd79c932bfe554c4674c4b9014eea880b9042186b1c6ffe27f37bf10ff",
+      "bytes": 1942
+    },
+    "phase1c/artifact-manifest.json": {
+      "sha256": "2c2af72720457cec4df3c13ffda0481eadcf4ff5679fd4cbeaad8cccc933c793",
+      "bytes": 1542
+    },
+    "phase1d/artifacts/development-failure-attribution.jsonl": {
+      "sha256": "806350e4aa65d14c20a9a3a73f16f433bd6cb4f348e898914ba9dde54cf3f4b3",
+      "bytes": 9752
+    },
+    "phase1d/artifacts/failure-analysis-summary.json": {
+      "sha256": "e43066a81783af30211c8fbd787bcf307c45472c5c88c2e912051ccedb739d5a",
+      "bytes": 1923
+    },
+    "phase1i/phase-1i-transition-attribution.jsonl": {
+      "sha256": "0917482dbb7d381cc560da14cf6c7f5205421915385d6ca7964579c4390af831",
+      "bytes": 43259
+    },
+    "phase1i/phase-1i-treatment-failure-summary.json": {
+      "sha256": "a914f7cc658722556c3d0a38947313c0dcfc69fa57e304f7a76ddd1b65864b22",
+      "bytes": 867
+    },
+    "SR-Agents/data/bench/corpus/corpus.json": {
+      "sha256": "16ee509ae5bea8c2e17167dffecd89100a7d8dfa31256c3742426758c7169b5e",
+      "bytes": 232255987
+    }
+  }
+}

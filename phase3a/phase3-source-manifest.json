@@ -1,0 +1,93 @@
+{
+  "phase": "PHASE_3A",
+  "audit_type": "OFFLINE_DEVELOPMENT_ONLY_METADATA_AUDIT",
+  "source_artifacts": {
+    "phase1a/development-ids.json": {
+      "sha256": "aa495ad419ef101898cef302d938ed8226d563cffa76ae2d7bd226485d851fe0",
+      "bytes": 13285
+    },
+    "phase1b/baseline-config.json": {
+      "sha256": "5afe185b2c5948d7afba56bcbca6ad90e54872a02e7be24545e95d3ceaf2d852",
+      "bytes": 4277
+    },
+    "phase1c/artifact-manifest.json": {
+      "sha256": "2c2af72720457cec4df3c13ffda0481eadcf4ff5679fd4cbeaad8cccc933c793",
+      "bytes": 1542
+    },
+    "phase1c/execution-manifest.json": {
+      "sha256": "a2ff1b6f52e5194021fe0079cd9d1421a30d1a06d64a435a3fb6618c4a8f2a70",
+      "bytes": 1505
+    },
+    "phase1c/input/theoremqa-development-80.json": {
+      "sha256": "dd9904b02fc83e9949bf816ab9dd77690f9e87aee7c49f36014b3394e37218fd",
+      "bytes": 36719
+    },
+    "phase1c/artifacts/retrieval/theoremqa-development80-bm25-top50.json": {
+      "sha256": "5056225f498f59513e5603556de0c11985d91d00c27310ae2d74388e7321282d",
+      "bytes": 405587
+    },
+    "phase1c/artifacts/inference/theoremqa-development80-bm25-top1-direct.jsonl": {
+      "sha256": "9d6bd9c3566fb48f2719113a6917987507fa315d2aac624628a788ee7cde196e",
+      "bytes": 23608
+    },
+    "phase1c/artifacts/telemetry/deepseek-v4-flash-development80.jsonl": {
+      "sha256": "f8b2090fd1da5aab1d10cb03311f2d7874c9d6e3eb385c559c9c92d4242d8739",
+      "bytes": 32448
+    },
+    "phase1c/artifacts/baseline-summary.json": {
+      "sha256": "a5a880fd79c932bfe554c4674c4b9014eea880b9042186b1c6ffe27f37bf10ff",
+      "bytes": 1942
+    },
+    "phase1g/artifacts/phase-1g-request-shape-equivalence.jsonl": {
+      "sha256": "a4cf3268a18aaa1e14f25cb21f7de1829853fabc32456c677a1559043c8ebc3e",
+      "bytes": 84208
+    },
+    "phase1g/artifacts/phase-1g-integrity-report.json": {
+      "sha256": "ed7bfb9710c04b598377484d85f56a725386e338a0c8b31089b46b69b78b9f98",
+      "bytes": 1612
+    },
+    "phase2a/PHASE_2A_DECISION.md": {
+      "sha256": "83d6b43e8843593267971fa5841a6383ff0c4bf5cda04904423d72f11193b7b2",
+      "bytes": 1044
+    },
+    "phase0r/telemetry/deepseek-v4-flash-pricing-snapshot.json": {
+      "sha256": "e63c09606ab04c662e805c8e2f33a14d3d1fbbd8973e5873578e633fff4755cc",
+      "bytes": 454
+    },
+    "SR-Agents/data/bench/corpus/corpus.json": {
+      "sha256": "16ee509ae5bea8c2e17167dffecd89100a7d8dfa31256c3742426758c7169b5e",
+      "bytes": 232255987
+    },
+    "SR-Agents/src/sragents/infer/engines/direct.py": {
+      "sha256": "bbda0fd551cb34235b001d24fd466fa92c3195c63c5bd63bbdd8f3cd3a4b9596",
+      "bytes": 2179
+    },
+    "SR-Agents/src/sragents/llm.py": {
+      "sha256": "1b108d45e4c83d0d879760786ab444655316fee44d9a0cabafb8bc5fd4a0b145",
+      "bytes": 3579
+    },
+    "SR-Agents/src/sragents/prompts.py": {
+      "sha256": "95aa1c1292df20c7c4cc791193ec7e7627642114eb6c6d8b6ea241ff2130fd81",
+      "bytes": 4922
+    },
+    "SR-Agents/src/sragents/infer/providers/topk.py": {
+      "sha256": "bfcc6717429321f0662e54795137c8fcfb62c8ce6f5f8894a32e72637bea032b",
+      "bytes": 2122
+    }
+  },
+  "source_integrity": {
+    "development_ids": 80,
+    "inputs": 80,
+    "retrieval_results": 80,
+    "inference_rows": 80,
+    "telemetry_rows": 80,
+    "phase1g_request_witness_rows": 80,
+    "corpus_skills": 26262
+  },
+  "prohibited_content_read": {
+    "heldout": 0,
+    "reserve": 0,
+    "unused": 0
+  },
+  "new_api_calls": 0
+}

@@ -1,0 +1,42 @@
+{
+  "phase": "SKILLPILOT_PHASE_1C_DEVELOPMENT_BASELINE",
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "created_at_utc": "2026-08-15T22:26:09.502517+00:00",
+  "development_id_source": "../phase1a/development-ids.json",
+  "development_working_subset": "input/theoremqa-development-80.json",
+  "development_case_count": 80,
+  "run_order": "frozen development-ids.json order",
+  "latency_percentile_method": {
+    "method": "nearest_rank",
+    "p95_rank_formula": "ceil(0.95 * n) on ascending per-logical-case successful upstream latencies",
+    "p95_rank_for_n_80": 76
+  },
+  "telemetry_aggregation_unit": "one successful model request per logical case",
+  "heldout_content_reads": 0,
+  "reserve_content_reads": 0,
+  "retrieval_freeze": {
+    "artifact": "artifacts/retrieval/theoremqa-development80-bm25-top50.json",
+    "sha256": "5056225f498f59513e5603556de0c11985d91d00c27310ae2d74388e7321282d",
+    "retriever": "bm25",
+    "corpus_size": 26262,
+    "query_count": 80,
+    "top_k": 50,
+    "metrics": {
+      "Recall@1": 0.5125,
+      "nDCG@1": 0.5125,
+      "Recall@5": 0.675,
+      "nDCG@5": 0.600325841431604,
+      "Recall@10": 0.725,
+      "nDCG@10": 0.615948362888223,
+      "Recall@50": 0.875,
+      "nDCG@50": 0.6511611402443087
+    }
+  },
+  "baseline_execution": {
+    "completed_at_utc": "2026-08-15T22:45:04.092225+00:00",
+    "primary_logical_cases": 80,
+    "manual_recovery_count": 0,
+    "valid_inference_cases": 80,
+    "evaluated_cases": 80
+  }
+}

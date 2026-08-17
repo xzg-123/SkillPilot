@@ -1,0 +1,78 @@
+{
+  "phase": "SKILLPILOT_PHASE_1F_MAIN_TREATMENT_DESIGN",
+  "status": "SKILLPILOT_PHASE_1F_PASS",
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "treatment": {
+    "id": "T1_NON_THINKING_EXECUTION",
+    "main_treatment_count": 1,
+    "single_intended_variable": {
+      "name": "DeepSeek V4 Flash thinking mode",
+      "baseline": "API_DEFAULT_ENABLED",
+      "treatment": "EXPLICITLY_DISABLED",
+      "request_extra_body": {"thinking": {"type": "disabled"}}
+    },
+    "implementation_selected": "PROJECT_OWNED_EXTERNAL_SR_AGENTS_PLUGIN",
+    "future_plugin_module": "phase1g/runtime/skillpilot_t1_non_thinking.py",
+    "future_plugin_engine": "skillpilot_t1_non_thinking_direct",
+    "implementation_completed_in_phase_1f": false
+  },
+  "frozen_equivalence": {
+    "dataset": "TheoremQA",
+    "development_case_count": 80,
+    "development_subset_sha256": "dd9904b02fc83e9949bf816ab9dd77690f9e87aee7c49f36014b3394e37218fd",
+    "retrieval_artifact": "../phase1c/artifacts/retrieval/theoremqa-development80-bm25-top50.json",
+    "retrieval_artifact_sha256": "5056225f498f59513e5603556de0c11985d91d00c27310ae2d74388e7321282d",
+    "provider": "topk",
+    "provider_k": 1,
+    "selected_skill": "same frozen Top-1 per case",
+    "engine_semantics": "direct",
+    "model": "deepseek-v4-flash",
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "prompt": "identical",
+    "skill_content": "identical",
+    "corpus": "identical",
+    "evaluator": "identical",
+    "workers": 1,
+    "pricing_snapshot": "identical",
+    "telemetry_methodology": "identical metadata-only proxy methodology",
+    "routing_metrics_identical_by_construction": {"Recall@1": 0.5125, "Recall@10": 0.725, "nDCG@10": 0.615948362888223}
+  },
+  "temperature_interpretation_limitation": {
+    "same_request_level_value_passed": 0.7,
+    "baseline_thinking_mode_behavior": "documented non-operative",
+    "treatment_non_thinking_mode_behavior": "may be operative",
+    "temperature_tuned": false,
+    "second_temperature_treatment_allowed": false
+  },
+  "pre_execution_request_shape_gate": {
+    "network_access": false,
+    "fixture": "synthetic messages and synthetic Skill content only",
+    "must_match": ["model", "messages", "temperature", "max_tokens", "stop", "provider_output", "selected_skill"],
+    "only_intentional_semantic_difference": "extra_body.thinking.type = disabled",
+    "real_benchmark_prompts_persisted": false
+  },
+  "execution_contract": {
+    "logical_treatment_slots": 80,
+    "treatment_denominator": 80,
+    "manual_rerun_for_model_outcome": false,
+    "reuse_frozen_retrieval_artifact": true,
+    "new_retrieval_ranking_allowed": false
+  },
+  "metrics_and_decisions": {
+    "primary_metric": {"name": "END_TASK_ACCURACY", "baseline": "61/80", "go": ">=65/80", "conditional_go": ["63/80", "64/80"], "no_go": "<=62/80 or frozen Phase 1E No-Go condition"},
+    "primary_diagnostic": {"name": "GENERATION_TRUNCATION_COUNT", "baseline": 10},
+    "additional_diagnostics": ["finish_reason_distribution", "completion_tokens", "total_tokens", "latency_median", "latency_p95", "latency_mean", "actual_estimated_cost", "normalized_no_cache_cost"],
+    "target_cohort": {"name": "D0_GENERATION_TRUNCATED", "count": 10, "headline_metric": false}
+  },
+  "integrity": {
+    "deepseek_calls": 0,
+    "development_treatment_runs": 0,
+    "heldout_content_reads": 0,
+    "reserve_content_reads": 0,
+    "official_source_modifications": 0,
+    "benchmark_modifications": 0,
+    "official_source_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+    "official_worktree_clean": true
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "baseline_id": "B0_BM25_TOP1_DIRECT",
+  "dataset": "theoremqa",
+  "population": {
+    "split": "DEVELOPMENT",
+    "frozen_id_source": "../phase1a/development-ids.json",
+    "expected_logical_cases": 80,
+    "run_order": "frozen development-ids.json order",
+    "content_access": "Development only"
+  },
+  "retrieval": {
+    "retriever": "bm25",
+    "bm25_parameters": "official defaults; unmodified",
+    "corpus": "../SR-Agents/data/bench/corpus/corpus.json",
+    "corpus_size": 26262,
+    "top_k": 50,
+    "artifact_requirement": "persist complete top-50 retrieval JSON"
+  },
+  "routing": {
+    "provider": "topk",
+    "k": 1,
+    "source": "formal Development BM25 top-50 retrieval artifact",
+    "engine": "direct"
+  },
+  "model": {
+    "identifier": "deepseek-v4-flash",
+    "api_base": "https://api.deepseek.com",
+    "thinking_mode": "API_DEFAULT_ENABLED",
+    "reasoning_effort": "API_DEFAULT_HIGH",
+    "workers": 1,
+    "max_tokens": 4096,
+    "direct_engine_temperature": 0.7,
+    "temperature_behavior": "DeepSeek thinking-mode API behavior: parameter has no effect; do not tune"
+  },
+  "runtime": {
+    "sr_agents_sha": "277fd8d2bbd7d3b81a5cf4ffa6e87e18c7906e4f",
+    "sragents_version": "1.0.1",
+    "python_version": "3.10.11",
+    "openai_sdk_version": "3.1.0",
+    "uv_version": "0.12.4",
+    "windows_runtime_recipe": "../phase0r/WINDOWS_RUNTIME_RECIPE.md",
+    "telemetry_proxy": "../phase0r/telemetry/deepseek_telemetry_proxy.py",
+    "telemetry_proxy_sha256": "07341E8EBFFECD5F1CBBE2E25201FE6E5AF47327DDCF65B54B132D976BF3388F",
+    "pricing_snapshot": "../phase0r/telemetry/deepseek-v4-flash-pricing-snapshot.json"
+  },
+  "validity": {
+    "expected_logical_cases": 80,
+    "valid_inference_outputs": 80,
+    "valid_evaluator_records": 80,
+    "unique_ids": 80,
+    "duplicates": 0,
+    "missing": 0,
+    "official_evaluator_failures": 0,
+    "headline_accuracy_denominator": 80
+  },
+  "metrics": {
+    "primary_product_metric": "end_task_accuracy = correct / 80",
+    "primary_routing_metrics": ["Recall@1", "Recall@10", "nDCG@10"],
+    "additional_recoverable_routing_metrics": ["Recall@5", "Recall@50", "nDCG@1", "nDCG@5", "nDCG@50"],
+    "operational_guardrails": ["completion_rate", "api_incidents", "logical_case_count", "upstream_request_count", "sdk_retry_count_if_recoverable", "manual_recovery_count", "latency_median", "latency_p95", "latency_mean", "total_prompt_tokens", "total_cache_hit_input_tokens", "total_cache_miss_input_tokens", "total_completion_tokens", "total_tokens", "mean_tokens_per_case"]
+  },
+  "cost_methodology": {
+    "pricing_snapshot": "../phase0r/telemetry/deepseek-v4-flash-pricing-snapshot.json",
+    "actual_estimated_cost_usd": "cache_hit_tokens / 1_000_000 * 0.0028 + cache_miss_tokens / 1_000_000 * 0.14 + completion_tokens / 1_000_000 * 0.28",
+    "normalized_no_cache_cost_usd": "prompt_tokens / 1_000_000 * 0.14 + completion_tokens / 1_000_000 * 0.28"
+  },
+  "retry_incident_contract": {
+    "sdk_default_max_retries": 2,
+    "max_upstream_attempts_per_logical_call_when_sdk_retries": 3,
+    "sdk_automatic_retry_evidence": ["transport/connection exception", "timeout exception", "HTTP 408", "HTTP 409", "HTTP 429", "HTTP 5xx", "x-should-retry=true"],
+    "manual_recovery_maximum": 1,
+    "never_retry_for": ["incorrect answer", "empty extracted answer", "poor Gold rank", "strange reasoning", "incorrect evaluator result"],
+    "error_row_resume_limitation": "Current SR-Agents resume treats any complete JSONL row, including an error row, as completed. Do not use --force or delete a failed case to obtain 80/80. If the sole manual recovery cannot fill an actually missing record without rerunning completed cases, the formal baseline is BLOCKED."
+  },
+  "heldout_policy": {
+    "heldout_validation": "SEALED",
+    "reserve": "SEALED",
+    "full_frozen_heldout_denominator": 80,
+    "primary_unexposed_heldout_denominator": 79,
+    "phase0_prior_exposure_id": "theoremqa_00009",
+    "do_not_run_in_this_phase": true
+  },
+  "prohibited_arms_or_changes": ["no_skill", "oracle", "llm_select", "progressive_disclosure", "bge", "hybrid", "llm_rerank", "query_expansion", "corpus_filtering", "bm25_parameter_change", "prompt_change", "non_thinking_switch", "temperature_tuning"],
+  "contract_status": "FROZEN"
+}

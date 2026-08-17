@@ -1,0 +1,15 @@
+{
+  "construction_errors": 0,
+  "development_requests_tested": 80,
+  "gate_status": "SKILLPILOT_PHASE_1H_R1_RUNTIME_GATE_PASS",
+  "heldout_reads": 0,
+  "mock_upstream_received": 80,
+  "payload_equality_count": 80,
+  "phase": "SKILLPILOT_PHASE_1H_R1_RUNTIME_PATH_RECOVERY",
+  "proxy_accepted": 80,
+  "real_deepseek_requests": 0,
+  "reserve_reads": 0,
+  "route_alias": "/v1/chat/completions -> existing ProxyHandler.do_POST",
+  "same_telemetry_handler": true,
+  "unexpected_body_diffs": 0
+}

@@ -1,0 +1,11 @@
+{
+  "status": "FROZEN_COMPLETE_READY_FOR_OFFICIAL_EVALUATION",
+  "completed_arms": [
+    "B0",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "semantic_retries": 0,
+  "generation_evaluation_separation": "evaluation_not_invoked"
+}

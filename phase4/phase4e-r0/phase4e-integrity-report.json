@@ -1,0 +1,23 @@
+{
+  "status": "PHASE_4E_R0_PASS_READY_FOR_DESIGN40_AUTHORIZATION",
+  "phase4c_history_preserved": true,
+  "phase4c_interpretation": {"architecture_outcome":"NOT_OBSERVED","skillsight_local_preprocessing_runtime_feasibility":"BLOCKED_INFEASIBLE_ON_CURRENT_RUNTIME"},
+  "frozen_arms": ["B0","B1","B2","B3"],
+  "design40_sha256": "d9eb08b1b64547c5c5bf0302fa2a536af20128f6593fad80c4a4da2deaf19117",
+  "offline_tests": {"passed":10,"total":10},
+  "counters": {"DESIGN40_SEMANTIC_READS":0,"ARCHITECTURE_DEV80_SEMANTIC_READS":0,"PRIMARY_HELDOUT79_SEMANTIC_READS":0,"RESERVE40_SEMANTIC_READS":0,"ARCHITECTURE_SEALED427_SEMANTIC_READS":0,"DEEPSEEK_CALLS":0,"OFFICIAL_EVALUATOR_CALLS":0,"B0_B1_B2_B3_EXECUTIONS":0},
+  "official_evaluator_changed": false,
+  "implementation_files": {
+    "phase4/phase4e/rapid_capability.py":"CBE0725599A07C9DE6C5FBBD5A0E87CEF12BE6BDADBD05BB7F8957327C2F2C02",
+    "phase4/tests/test_phase4e_pre_design.py":"48F9AFCFD95925C88E14822CB27966B295581C2C58A29CDC4D4D6A681494F941",
+    "phase4/execution/answer_normalizer.py":"4C4384D9D843A2A72E80571F7E83D0C06F789BC47F1F0A98A97765F5E904F6CC",
+    "phase4/execution/consensus.py":"C90D15AEEFD721522FC570898D68FC2B1B7D81A906EB5922C6F37026AE6E566B",
+    "phase4/execution/verifier_contract.py":"804FAFF6DFA8CA4A38DFCF749815A9BCF93F32C2D7F9A459DDCDCD38EEE08A2A",
+    "SR-Agents/src/sragents/infer/engines/direct.py":"BBDA0FD551CB34235B001D24FD466FA92C3195C63C5BD63BBDD8F3CD3A4B9596",
+    "SR-Agents/src/sragents/prompts.py":"95AA1C1292DF20C7C4CC791193EC7E7627642114EB6C6D8B6EA241FF2130FD81",
+    "SR-Agents/src/sragents/retrieve/bm25.py":"7DF460AA1447BD6FB56CC1E2B189F003AEB7D78F2214621437DDA9FD2BE26069",
+    "SR-Agents/src/sragents/evaluate/datasets/theoremqa.py":"525721B4A8FECC91DC0E1E76306AADF019F9DA9ECACB8D37CB323076C8F67941",
+    "phase4/split/phase4-split-manifest.json":"FAC272EE220DDC9A985EB924CF2D7AAE520B26B7E63D9B1992F4A57BA1AF6731"
+  },
+  "new_files_are_pre_design_wiring_and_observability_only": true
+}
