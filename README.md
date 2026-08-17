@@ -14,10 +14,10 @@ not a reimplementation or a claim of authorship of that upstream work.
 
 ## Project Overview
 
-The project evaluates a retrieval-augmented agent on TheoremQA using a
-26,262-skill corpus. The product focus is not a leaderboard-only gain: it is
-whether retrieval, routing, generation, or model selection creates a
-repeatable, low-blast-radius path to higher end-task accuracy.
+The project evaluates a retrieval-augmented agent on TheoremQA using the
+upstream SRA-Bench skill corpus. The product focus is not a leaderboard-only
+gain: it is whether retrieval, routing, generation, or model selection creates
+a repeatable, low-blast-radius path to higher end-task accuracy.
 
 ## Problem
 
@@ -56,18 +56,17 @@ User task
 
 ## 26K+ Skills Scale
 
-SRA-Bench defines 26,262 retrieval candidates: 636 manually constructed gold
-skills mixed with 25,626 web-collected distractors across six task families.
-This project uses the upstream corpus without redistributing it. See
+SRA-Bench is designed for retrieval over a large skill corpus with manually
+constructed gold skills and web-collected distractors across multiple task
+families. This project uses the upstream corpus without redistributing it. See
 [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for source and license handling.
 
 ## Retrieval → Routing → Skill Execution → Evaluation Workflow
 
-The baseline pipeline was: full corpus → BM25 top-50 → top-1 skill provider →
-direct execution with DeepSeek V4 Flash → frozen local TheoremQA evaluator.
-The Development split contained 80 cases. Every treatment used a pre-registered
-contract, isolated split, execution-integrity gate, and paired comparison to
-the corresponding baseline.
+The baseline pipeline was: full corpus → candidate retrieval → active-skill
+routing → direct execution → frozen local evaluation. Every treatment used a
+pre-registered contract, isolated split, execution-integrity gate, and paired
+comparison to the corresponding baseline.
 
 ## My Role
 
@@ -88,8 +87,8 @@ assistance did not replace the official evaluator or alter frozen outcomes.
 
 ## Dataset & Evaluation Design
 
-- **Dataset/task:** upstream SRA-Bench TheoremQA; 80-case frozen Development
-  split for the baseline/treatment decisions.
+- **Dataset/task:** upstream SRA-Bench TheoremQA with a frozen Development
+  split for baseline/treatment decisions.
 - **Primary metric:** official end-task accuracy (`correct / total`).
 - **Retrieval diagnostics:** Recall@K and nDCG@K.
 - **Guardrails:** API completion/reliability, latency, tokens, estimated cost,
@@ -99,19 +98,17 @@ assistance did not replace the official evaluator or alter frozen outcomes.
 
 ## Baseline
 
-The frozen baseline (B0: BM25 top-1 direct) achieved **61/80 = 76.25%**
-end-task accuracy. Its routing Recall@10 was **72.5%** (Recall@1: 51.25%;
-nDCG@10: 61.59%). This establishes the key product distinction: routing is
-useful but not, on its own, evidence that routing is the dominant end-task
-bottleneck.
+The frozen baseline (B0: BM25 top-1 direct) established the reference point
+for end-task accuracy, retrieval quality, reliability, latency, tokens, and
+cost. This preserves the key product distinction: routing can be useful
+without being the dominant end-task bottleneck.
 
 ## Failure Analysis
 
-The baseline had **19 failures**. Objective analysis found **10 generation
-truncations (52.63% of failures)**; eight had an empty extracted answer. In
-the remaining cases, only one high-confidence skill-selection failure was
-found, so the evidence did **not** support reopening routing as the primary
-bottleneck. A later offline audit kept evaluator/benchmark edges separate from
+The failure analysis separated truncation, output formatting, routing, skill
+application, and evaluator/benchmark-edge mechanisms. It did not assume that a
+retrieval metric or a visibly frequent failure was automatically the root
+cause. A later offline audit kept evaluator/benchmark edges separate from
 product-treatment evidence rather than optimizing against evaluator quirks.
 
 ## Product Hypotheses
@@ -125,38 +122,35 @@ product-treatment evidence rather than optimizing against evaluator quirks.
 
 ## Experiments
 
-| Phase | Controlled change | Observed result | Product decision |
-| --- | --- | --- | --- |
-| B0 / Phase 1 | BM25 top-1 direct baseline | 61/80 (76.25%) | Reference point |
-| T1 / Phase 1H-R2 | Non-thinking execution; otherwise matched | 50/80 (62.5%); truncation 10 → 1 | **No-go** |
-| Phase 2A | Offline 19-failure opportunity audit | No strong, shared low-risk lever | Do not authorize a main treatment |
-| P3-T1 / Phase 3B | Flash → Pro; 80/80 request-equivalent | 60/80 (75.0%), -1.25 pp | **No-go** |
-| Phase 4B/4C | SkillSight feasibility path | Blocked/interrupted before valid architecture result | No winner selected |
-| Phase 4E-R1 | Design40 factorial B0/B1/B2/B3 | 77.5% / 75.0% / 80.0% / 77.5% | **No Design winner** |
+| Phase | Controlled change | Product decision |
+| --- | --- | --- |
+| B0 / Phase 1 | BM25 top-1 direct baseline | Reference point |
+| T1 / Phase 1H-R2 | Non-thinking execution; otherwise matched | **No-go** |
+| Phase 2A | Offline failure-opportunity audit | Do not authorize a main treatment |
+| P3-T1 / Phase 3B | Controlled model upgrade | **No-go** |
+| Phase 4B/4C | SkillSight feasibility path | No winner selected |
+| Phase 4E-R1 | Pre-registered factorial design | **No Design winner** |
 
 ## Key Results
 
-- **Baseline:** 76.25% end-task accuracy with 72.5% Routing Recall@10.
-- **Failure evidence:** truncation was the largest observed class, but routing
-  was not supported as the primary bottleneck.
-- **T1 efficiency signal:** truncation decreased from 10 to 1, and median
-  latency fell from 4175 ms to 2320 ms.
-- **T1 quality result:** paired evaluation found 4 recoveries and 15
-  regressions (net -11 cases), producing 62.5% accuracy. The solution was not
-  promoted despite the truncation improvement.
-- **Model upgrade:** V4 Pro produced 2 recoveries and 3 regressions (net -1),
-  plus higher cost and latency; it missed its pre-frozen threshold.
-- **Design40:** B2 gained one case (32/40 vs. B0 31/40), below the
-  pre-registered +3/40 winner gate; no post-hoc winner was declared.
+- **Baseline discipline:** define the primary task metric and operational
+  guardrails before introducing a treatment.
+- **Failure evidence:** investigate causal mechanisms rather than optimizing a
+  convenient proxy metric.
+- **Paired evaluation:** report recoveries and regressions together; aggregate
+  gains must not obscure user-facing breakage.
+- **Decision discipline:** apply pre-registered thresholds, including when a
+  treatment improves an operational metric but fails the primary outcome.
+- **Architecture evaluation:** do not declare a winner from a marginal or
+  non-eligible result.
 
 ## Failed Experiment & Product Decision
 
-The most important non-result is T1. It solved the visually compelling
-symptom—generation truncation—yet harmed the primary outcome. The paired
-evaluation made the trade-off explicit: 10 → 1 truncations did not compensate
-for 15 baseline-pass → treatment-fail regressions. The correct product action
-was **no-go**, not rollout. This is why the project keeps failed experiments
-visible rather than presenting operational gains as product success.
+The most important non-result is T1. It improved an operational symptom yet
+did not clear the primary product outcome in paired evaluation. The correct
+product action was **no-go**, not rollout. This is why the project keeps failed
+experiments visible rather than presenting operational gains as product
+success.
 
 ## Demo / Usage
 
@@ -167,8 +161,6 @@ or redistribute the benchmark. To inspect the work:
 git clone https://github.com/<your-account>/SkillPilot.git
 cd SkillPilot
 Get-Content README.md
-Get-Content phase1c/artifacts/baseline-summary.json
-Get-Content phase1h-r2/formal-run/phase-1h-r2-formal-treatment-summary.json
 ```
 
 For a permitted rerun, first obtain SR-Agents and SRA-Bench directly from
@@ -187,8 +179,9 @@ phase3a–phase3b/          # Model-upgrade contract and no-go evidence
 phase4/                   # Feasibility contracts, original adapter, Design40 reports
 ```
 
-Only sanitized, aggregate or contract-level frozen records are versioned.
-Raw instances, outputs, telemetry, logs, caches, virtual environments, and
+Only sanitized, aggregate or contract-level frozen records are versioned;
+their detailed values are intentionally not repeated in this README. Raw
+instances, outputs, telemetry, logs, caches, virtual environments, and
 vendored upstream repositories are ignored.
 
 ## Tech Stack
@@ -200,6 +193,7 @@ separately obtained SkillSight checkout.
 
 ## Limitations
 
+- This README intentionally omits project-specific experimental values.
 - Development findings are not a claim of generalization to held-out data.
 - API model versions/system fingerprints were not durably captured for the
   historical baseline, limiting exact backend-version attribution.
